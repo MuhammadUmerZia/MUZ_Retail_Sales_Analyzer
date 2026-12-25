@@ -1,6 +1,7 @@
 # MUZ Retail Sales Analyzer
 
 A Python tool that reads sales CSV files, validates each transaction, removes duplicate transaction IDs, and produces a sales summary. Rows that fail validation or are duplicates are saved to separate files for review.
+"The included CSV is generated sample data for demonstration."
 
 ## Business Problem
 
@@ -83,7 +84,7 @@ Tested on a sample retail sales dataset of 1,000 rows.
 |---|---:|
 | Valid Transactions | 954 |
 | Rejected Transactions | 46 |
-| Total Sales | $384540.85 |
+| Total Sales | $384,540.85 |
 | Average Transaction Value | 403.08 |
 | Highest Transaction Value | 4200.00 |
 | Lowest Transaction Value | 5.00 |
