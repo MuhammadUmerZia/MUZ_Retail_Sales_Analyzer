@@ -1,0 +1,1001 @@
+transaction_id,date,customer_name,product,category,quantity,unit_price,total_amount,payment_method,status
+TXN1615,2026-12-06,Iqra Shah,Wireless Mouse,Accessories,3,25.00,75.00,Cash,Completed
+TXN1320,2026-12-10,,Laptop,Electronics,5,800.00,,Mobile Wallet,Pending
+TXN1638,2026-12-17,Anaya Javed,Keyboard,Accessories,1,42.00,42.00,Mobile Wallet,Completed
+TXN1823,2026-12-17,Sara Iqbal,Tablet,Electronics,1,0,250.00,Mobile Wallet,Pending
+TXN1668,2026-12-02,Hira Ali,Laptop,Electronics,4,800.00,3200.00,Bank Transfer,Pending
+TXN1381,2026-12-14,Maham Butt,Power Bank,Accessories,1,31.50,31.50,Cash,Cancelled
+TXN1861,2026-12-08,Noor Ahmed,Keyboard,Accessories,4,40.00,160.00,Bank Transfer,Pending
+TXN1542,2026-12-24,Hamza Siddiqui,Microphone,Accessories,3,75.00,225.00,Bank Transfer,Completed
+TXN1598,2026-12-05,Adeel Malik,Wireless Mouse,Accessories,1,25.00,37.50,Card,Cancelled
+TXN1159,2026-12-10,Hira Siddiqui,Keyboard,Accessories,5,40.00,200.00,Cash,Completed
+TXN1663,2026-12-28,Zain Shah,External SSD,Storage,1,90.25,90.25,Card,Completed
+TXN1298,2026-12-27,Zain Farooq,Printer,Office,2,150.00,300.00,Card,Completed
+TXN1704,2026-12-30,,HDMI Adapter,Accessories,3,14.00,42.00,Card,Completed
+TXN1747,2026-12-23,Zain Butt,Smartphone,Electronics,1,500.00,500.00,Mobile Wallet,Completed
+TXN1074,2026-12-02,Zain Farooq,Desk Lamp,Office,4,28.00,132.00,Cash,Pending
+TXN1488,2026-12-11,Saad Ali,Smartphone,Electronics,5,475.00,2375.00,Mobile Wallet,Completed
+TXN1379,2026-12-01,Rayan Ahmed,Power Bank,Accessories,2,28.50,57.00,Mobile Wallet,Completed
+TXN1927,2026-12-07,Maham Javed,Router,Networking,1,68.25,68.25,Cash,Cancelled
+TXN1035,2026-12-18,Zoya Sheikh,USB Cable,Accessories,2,4.75,9.50,Mobile Wallet,Cancelled
+TXN1589,2026-12-05,Hassan Shah,HDMI Adapter,Accessories,4,14.00,56.00,Card,Pending
+TXN1948,2026-12-03,Ahmed Chaudhry,Tablet,Electronics,5,250.00,1250.00,Cash,Completed
+TXN1706,2026-12-15,Zoya Raza,Headphones,Accessories,2,35.00,82.50,Cash,Cancelled
+TXN1328,2026-12-16,Zain Ahmed,Smartphone,Electronics,2,500.00,1000.00,Mobile Wallet,Completed
+TXN1977,2026-12-24,Maham Shah,Laptop,Electronics,3,800.00,2400.00,Card,Pending
+TXN1560,2026-12-23,Zoya Chaudhry,Keyboard,Accessories,5,40.00,200.00,Bank Transfer,Completed
+TXN1634,2026-12-26,Anaya Sheikh,Keyboard,Accessories,3,42.00,126.00,Cash,Cancelled
+TXN1806,2026-12-19,,Headphones,Accessories,1,35.00,35.00,Cash,Pending
+TXN1847,2026-12-01,Umar Siddiqui,Monitor,Electronics,1,180.00,180.00,Bank Transfer,Completed
+TXN1002,2026-12-10,Sara Khan,USB Cable,Accessories,5,5.25,26.25,Bank Transfer,Completed
+TXN1466,2026-12-06,Noor Iqbal,Headphones,Accessories,3,35.00,105.00,Cash,Cancelled
+TXN1603,2026-12-04,Iqra Sheikh,External SSD,Storage,1,95.00,95.00,Cash,Cancelled
+TXN1024,2026-12-03,Rayan Butt,Headphones,Accessories,4,33.25,133.00,Mobile Wallet,Cancelled
+TXN1012,2026-12-16,Ahmed Butt,Laptop,Electronics,3,840.00,2520.00,Card,Completed
+TXN1565,2026-12-01,Hira Shah,Webcam,Accessories,5,52.25,261.25,Cash,Completed
+TXN1796,2026-12-15,Ali Farooq,HDMI Adapter,Accessories,4,13.30,53.20,Cash,Completed
+TXN1502,2026-12-27,Zain Khan,Power Bank,Accessories,1,30.00,30.00,Mobile Wallet,Completed
+TXN1350,2026-12-15,Adeel Sheikh,Tablet,Electronics,5,250.00,1250.00,Card,Completed
+TXN1121,2026-12-27,Zoya Hussain,Router,Networking,4,61.75,247.00,Mobile Wallet,Completed
+TXN1836,2026-12-05,Maryam Javed,Router,Networking,3,68.25,204.75,Mobile Wallet,Completed
+TXN1952,2026-12-12,Maham Malik,Desk Lamp,Office,2,28.00,56.00,Cash,Pending
+TXN1335,2026-12-06,Bilal Akhtar,USB Drive,Storage,3,12.60,37.80,Cash,Cancelled
+TXN1261,2026-12-13,Hassan Raza,USB Cable,Accessories,1,5.25,5.25,Bank Transfer,Completed
+TXN1263,2026-12-31,Rayan Khan,Laptop,Electronics,1,800.00,800.00,Cash,Completed
+TXN1331,2026-12-25,Saad Malik,Monitor,Electronics,3,180.00,540.00,Bank Transfer,Completed
+TXN1789,2026-12-07,Usman Ali,Smartphone,Electronics,5,500.00,2500.00,Mobile Wallet,Completed
+TXN1913,2026-12-19,Omar Khan,Keyboard,Accessories,5,42.00,210.00,Card,Completed
+TXN1437,2026-12-18,Umar Khan,Monitor,Electronics,4,180.00,720.00,Bank Transfer,Completed
+TXN1016,2026-12-15,,Keyboard,Accessories,1,40.00,40.00,Card,Completed
+TXN1049,2026-12-08,Anaya Siddiqui,HDMI Adapter,Accessories,5,14.00,70.00,Mobile Wallet,Pending
+TXN1400,2026-12-23,Sara Chaudhry,USB Drive,Storage,1,12.00,12.00,Card,Cancelled
+TXN1516,2026-12-27,Sara Raza,Headphones,Accessories,3,36.75,110.25,Bank Transfer,Pending
+TXN1724,2026-12-03,Anaya Siddiqui,Router,Networking,2,65.00,130.00,Bank Transfer,Completed
+TXN1071,2026-12-30,Ayesha Butt,External SSD,Storage,5,95.00,475.00,Card,Pending
+TXN1120,2026-12-06,Usman Sheikh,Desk Lamp,Office,4,29.40,117.60,Card,Pending
+TXN1155,2026-12-12,Hamza Iqbal,Monitor,Electronics,5,180.00,900.00,Card,Pending
+TXN1441,2026-12-24,Zoya Javed,USB Drive,Storage,1,12.00,12.00,Bank Transfer,Completed
+TXN1758,2026-12-29,Umar Ali,Power Bank,Accessories,3,31.50,94.50,Mobile Wallet,Completed
+TXN1427,2026-12-08,Maryam Iqbal,Microphone,Accessories,3,71.25,213.75,Mobile Wallet,Cancelled
+TXN1779,2026-12-25,Hira Ahmed,USB Cable,Accessories,2,5.25,10.50,Bank Transfer,Cancelled
+TXN1160,2026-12-19,Daniyal Akhtar,HDMI Adapter,Accessories,4,14.70,58.80,Cash,Completed
+TXN1757,2026-12-21,Hassan Khan,Printer,Office,4,150.00,600.00,Mobile Wallet,Cancelled
+TXN1007,2026-12-08,Maryam Raza,Microphone,Accessories,1,75.00,75.00,Mobile Wallet,Completed
+TXN1784,2026-12-13,Bilal Akhtar,Desk Lamp,Office,4,28.00,112.00,Card,Cancelled
+TXN1424,2026-12-18,Umar Siddiqui,Wireless Mouse,Accessories,abc,25.00,25.00,Mobile Wallet,Pending
+TXN1612,2026-12-28,Hassan Malik,Wireless Mouse,Accessories,3,26.25,78.75,Mobile Wallet,Completed
+TXN1111,2026-12-28,Ayesha Butt,Desk Lamp,Office,3,28.00,84.00,Bank Transfer,Completed
+TXN1907,2026-12-03,Zoya Butt,Tablet,Electronics,3,250.00,750.00,Mobile Wallet,Completed
+TXN1528,2026-12-26,Omar Butt,USB Cable,Accessories,3,5.00,15.00,Mobile Wallet,Completed
+TXN1383,2026-12-14,Anaya Akhtar,Laptop Stand,Office,1,32.00,32.00,Mobile Wallet,Pending
+TXN1942,2026-12-29,Maryam Sheikh,Printer,Office,5,157.50,787.50,Bank Transfer,Completed
+TXN1743,2026-12-27,Hassan Hussain,USB Cable,Accessories,4,5.25,21.00,Mobile Wallet,Pending
+TXN1006,2026-12-22,Rayan Raza,Headphones,Accessories,5,35.00,175.00,Cash,Completed
+TXN1609,2026-12-27,Maham Butt,,Accessories,5,52.25,261.25,Mobile Wallet,Cancelled
+TXN1642,2026-12-05,Omar Siddiqui,Power Bank,Accessories,2,30.00,60.00,Bank Transfer,Completed
+TXN1221,2026-12-23,Hamza Shah,External SSD,Storage,3,95.00,285.00,Bank Transfer,Pending
+TXN1902,2026-12-09,Sara Ali,Laptop Stand,Office,4,33.60,134.40,Bank Transfer,Cancelled
+TXN1748,2026-12-13,Rayan Chaudhry,External SSD,Storage,4,99.75,399.00,Mobile Wallet,Pending
+TXN1633,2026-12-21,Hassan Siddiqui,HDMI Adapter,Accessories,4,14.70,58.80,Mobile Wallet,Pending
+TXN1470,2026-12-03,Hamza Akhtar,Power Bank,Accessories,5,30.00,150.00,Card,Completed
+TXN1590,2026-12-01,Adeel Ahmed,Monitor,Electronics,4,189.00,756.00,Mobile Wallet,Cancelled
+TXN1112,2026-12-26,Saad Ali,Keyboard,Accessories,2,38.00,76.00,Card,Completed
+TXN1613,2026-12-16,Maham Ali,Monitor,Electronics,4,180.00,740.00,Card,Completed
+TXN1885,2026-12-16,Zoya Ahmed,Printer,Office,4,150.00,600.00,Card,Completed
+TXN1718,2026-12-05,Omar Siddiqui,Monitor,Electronics,3,180.00,540.00,Mobile Wallet,Pending
+TXN1192,2026-12-01,Ahmed Shah,Microphone,Accessories,4,75.00,300.00,Bank Transfer,Completed
+TXN1820,2026-12-06,Maryam Javed,,Networking,4,68.25,273.00,Bank Transfer,Completed
+TXN1337,2026-12-07,Fatima Iqbal,Desk Lamp,Office,5,29.40,147.00,Cash,Completed
+TXN1153,2026-12-30,Hira Iqbal,Keyboard,Accessories,3,40.00,120.00,Card,Pending
+TXN1689,2026-15-40,Laiba Ali,Tablet,Electronics,4,250.00,1000.00,Cash,Completed
+TXN1520,2026-12-23,Daniyal Raza,Tablet,Electronics,5,250.00,1250.00,Cash,Completed
+TXN1055,2026-12-08,Maham Akhtar,Microphone,Accessories,3,75.00,225.00,Bank Transfer,Completed
+TXN1345,2026-12-13,Anaya Chaudhry,Router,Networking,5,65.00,325.00,Bank Transfer,Completed
+TXN1064,2026-12-08,Umar Siddiqui,Webcam,Accessories,4,55.00,220.00,Cash,Completed
+TXN1727,2026-12-24,Umar Malik,Monitor,Electronics,2,189.00,378.00,Bank Transfer,Cancelled
+TXN1309,2026-12-07,Hira Ali,Monitor,Electronics,2,189.00,378.00,Cash,Cancelled
+TXN1971,2026-12-15,Saad Shah,USB Drive,Storage,3,11.40,34.20,Cash,Completed
+TXN1680,2026-12-29,Sara Sheikh,External SSD,Storage,5,99.75,498.75,Bank Transfer,Completed
+TXN1465,2026-12-29,Zain Siddiqui,Tablet,Electronics,4,250.00,1000.00,Mobile Wallet,Pending
+TXN1575,2026-12-05,Daniyal Raza,Keyboard,Accessories,5,42.00,210.00,Cash,Completed
+TXN1375,2026-12-15,Ahmed Sheikh,Laptop Stand,Office,1,33.60,33.60,Bank Transfer,Completed
+TXN1330,2026-12-27,Maham Malik,HDMI Adapter,Accessories,4,14.00,56.00,Cash,Cancelled
+TXN1926,2026-12-15,Hamza Javed,Laptop,Electronics,5,840.00,4200.00,Mobile Wallet,Pending
+TXN1886,2026-12-21,Adeel Farooq,Wireless Mouse,Accessories,1,26.25,26.25,Card,Completed
+TXN1761,2026-12-10,Adeel Javed,USB Drive,Storage,5,12.60,63.00,Cash,Cancelled
+TXN1295,2026-12-02,Fatima Butt,HDMI Adapter,Accessories,1,14.00,14.00,Cash,Cancelled
+TXN1709,2026-12-09,Ahmed Javed,Microphone,Accessories,4,78.75,315.00,Cash,Completed
+TXN1109,2026-12-16,Umar Shah,Monitor,Electronics,2,180.00,360.00,Bank Transfer,Completed
+TXN1794,2026-12-28,Daniyal Malik,Microphone,Accessories,3,71.25,213.75,Cash,Cancelled
+TXN1119,2026-12-13,Noor Javed,,Accessories,1,4.75,4.75,Mobile Wallet,Completed
+TXN1299,2026-12-16,Ali Javed,USB Cable,Accessories,5,5.25,26.25,Cash,Cancelled
+TXN1569,2026-12-22,Ahmed Shah,Monitor,Electronics,1,189.00,189.00,Card,Completed
+TXN1721,2026-12-31,Fatima Ahmed,Tablet,Electronics,2,250.00,500.00,Card,Cancelled
+TXN1635,2026-12-18,Umar Malik,Keyboard,Accessories,4,40.00,160.00,Cash,Pending
+TXN1805,2026-12-03,Sara Khan,Monitor,Electronics,4,189.00,756.00,Bank Transfer,Cancelled
+TXN1090,2026-12-11,Maryam Butt,Desk Lamp,Office,1,28.00,28.00,Card,Completed
+TXN1058,2026-12-13,Zoya Khan,Wireless Mouse,Accessories,3,25.00,75.00,Mobile Wallet,Completed
+TXN1248,2026-12-23,Rayan Butt,Laptop,Electronics,1,800.00,800.00,Cash,Completed
+TXN1570,2026-12-06,Sara Malik,,Accessories,5,35.00,175.00,Card,Completed
+TXN1125,2026-12-31,Ahmed Khan,Laptop Stand,Office,1,30.40,30.40,Mobile Wallet,Completed
+TXN1567,2026-12-06,Noor Siddiqui,Smartphone,Electronics,5,500.00,2500.00,Card,Completed
+TXN1875,2026-12-15,Daniyal Shah,External SSD,Storage,3,95.00,285.00,Bank Transfer,Completed
+TXN1190,2026-12-27,Noor Butt,Microphone,Accessories,3,78.75,236.25,Card,Completed
+TXN1980,2026-12-16,Iqra Raza,Monitor,Electronics,5,180.00,900.00,Cash,Completed
+TXN1588,2026-12-03,Anaya Javed,Headphones,Accessories,1,35.00,35.00,Cash,Completed
+TXN1091,2026-12-18,Usman Siddiqui,Keyboard,Accessories,4,38.00,152.00,Bank Transfer,Pending
+TXN1921,2026-12-11,Ahmed Javed,HDMI Adapter,Accessories,4,14.00,76.00,Mobile Wallet,Completed
+TXN1731,2026-12-20,Ayesha Javed,Headphones,Accessories,5,36.75,183.75,Mobile Wallet,Completed
+TXN1964,2026-12-07,Saad Ahmed,Smartphone,Electronics,3,525.00,1575.00,Cash,Cancelled
+TXN1079,2026-12-22,Hamza Butt,Router,  Networking  ,4,65.00,260.00,Bank Transfer,Completed
+TXN1769,2026-12-12,Umar Ahmed,USB Drive,Storage,1,0,12.00,Mobile Wallet,Pending
+TXN1028,2026-12-16,Adeel Raza,HDMI Adapter,Accessories,2,14.00,28.00,Cash,Cancelled
+TXN1260,2026-12-19,Laiba Ali,USB Drive,Storage,5,12.00,60.00,Card,Completed
+TXN1403,2026-12-15,Zain Siddiqui,Keyboard,Accessories,2,40.00,80.00,Card,Completed
+TXN1051,2026-12-29,Maryam Ahmed,Laptop Stand,Office,4,32.00,128.00,Mobile Wallet,Cancelled
+TXN1901,2026-12-24,Hassan Raza,Laptop,Electronics,4,840.00,3360.00,Card,Completed
+TXN1812,2026-12-13,Ahmed Sheikh,Router,Networking,1,61.75,61.75,Bank Transfer,Cancelled
+TXN1279,2026-12-10,Zoya Chaudhry,Laptop,Electronics,5,800.00,4000.00,Mobile Wallet,Completed
+TXN1223,2026-12-13,Noor Chaudhry,Tablet,Electronics,3,237.50,712.50,Bank Transfer,Completed
+TXN1284,2026-12-23,Rayan Khan,Monitor,Electronics,2,180.00,360.00,Bank Transfer,Pending
+TXN1679,2026-12-16,Ali Ali,USB Drive,Storage,2,11.40,22.80,Mobile Wallet,Cancelled
+TXN1777,2026-12-13,Zoya Javed,Smartphone,Electronics,4,525.00,2100.00,Card,Completed
+TXN1605,2026-12-22,Fatima Hussain,Printer,Office,4,150.00,600.00,Bank Transfer,Cancelled
+TXN1029,2026-12-15,Sara Khan,Wireless Mouse,Accessories,5,25.00,125.00,Card,Completed
+TXN1705,2026-12-28,Hamza Akhtar,Keyboard,Accessories,3,42.00,126.00,Bank Transfer,Pending
+TXN1282,2026-12-07,Laiba Khan,USB Cable,Accessories,2,5.00,10.00,Mobile Wallet,Pending
+TXN1107,2026-12-23,Maham Hussain,Webcam,Accessories,4,52.25,209.00,Bank Transfer,Cancelled
+TXN1478,2026-12-12,Bilal Butt,USB Cable,Accessories,5,4.75,23.75,Card,Completed
+TXN1137,2026-12-20,Ayesha Hussain,HDMI Adapter,Accessories,4,14.00,56.00,Cash,Completed
+TXN1713,2026-12-19,,Headphones,Accessories,2,35.00,70.00,Bank Transfer,Completed
+TXN1296,2026-12-17,Adeel Butt,Microphone,Accessories,4,75.00,300.00,Mobile Wallet,Completed
+TXN1849,2026-12-03,Noor Ali,Laptop Stand,Office,4,32.00,128.00,Mobile Wallet,Cancelled
+TXN1697,2026-12-03,Umar Javed,USB Cable,Accessories,5,5.00,25.00,Cash,Completed
+TXN1313,2026-12-12,Ali Ahmed,Laptop Stand,Office,2,30.40,60.80,Mobile Wallet,Completed
+TXN1169,2026-12-27,Noor Akhtar,Smartphone,Electronics,3,500.00,1500.00,Card,Completed
+TXN1792,2026-12-29,Adeel Akhtar,Printer,Office,5,142.50,712.50,Cash,Completed
+TXN1616,2026-12-26,Ahmed Farooq,External SSD,Storage,4,95.00,380.00,Cash,Completed
+TXN1409,2026-12-15,Daniyal Javed,HDMI Adapter,Accessories,4,14.00,56.00,Bank Transfer,Pending
+TXN1916,2026-12-20,Hamza Sheikh,USB Drive,Storage,5,12.00,60.00,Cash,Completed
+TXN1602,2026-12-03,Hira Hussain,Power Bank,Accessories,3,28.50,85.50,Cash,Completed
+TXN1855,2026-12-12,Fatima Akhtar,Webcam,Accessories,2,55.00,110.00,Mobile Wallet,Pending
+TXN1716,2026-12-27,Umar Ali,Keyboard,Accessories,3,38.00,114.00,Mobile Wallet,Cancelled
+TXN1093,2026-12-27,Laiba Javed,Laptop Stand,Office,1,32.00,32.00,Bank Transfer,Pending
+TXN1979,2026-12-01,Ali Javed,Keyboard,Accessories,3,42.00,126.00,Mobile Wallet,Completed
+TXN1524,2026-12-13,Ayesha Shah,Router,Networking,5,65.00,325.00,Bank Transfer,Pending
+TXN1322,2026-12-26,Hira Javed,Tablet,Electronics,4,262.50,1050.00,Mobile Wallet,Completed
+TXN1543,2026-12-29,Ali Iqbal,Laptop Stand,Office,2,32.00,64.00,Bank Transfer,Pending
+TXN1810,2026-12-12,Maryam Hussain,Power Bank,Accessories,abc,28.50,85.50,Card,Completed
+TXN1390,2026-12-04,Ahmed Hussain,Laptop,Electronics,4,760.00,3040.00,Bank Transfer,Completed
+TXN1022,2026-12-11,Usman Akhtar,Smartphone,Electronics,0,475.00,1425.00,Bank Transfer,Pending
+TXN1746,2026-12-11,Hassan Farooq,USB Cable,Accessories,3,5.25,15.75,Mobile Wallet,Pending
+TXN1442,2026-12-05,Ayesha Iqbal,Tablet,Electronics,1,250.00,250.00,Cash,Completed
+TXN1162,2026-12-17,Zain Chaudhry,Laptop Stand,Office,4,32.00,128.00,Bank Transfer,Pending
+TXN1121,2026-12-27,Zoya Hussain,Router,Networking,4,61.75,247.00,Mobile Wallet,Completed
+TXN1671,2026-12-09,Hassan Hussain,Monitor,Electronics,4,180.00,720.00,Cash,Pending
+TXN1325,2026-12-14,Bilal Ali,Power Bank,Accessories,5,28.50,142.50,Mobile Wallet,Cancelled
+TXN1641,2026-12-22,Maham Ali,Microphone,Accessories,3,75.00,225.00,Mobile Wallet,Completed
+TXN1423,2026-12-16,Ahmed Khan,Laptop Stand,  Office  ,1,32.00,32.00,Mobile Wallet,Completed
+TXN1096,2026-12-12,Omar Javed,Laptop Stand,Office,5,30.40,152.00,Mobile Wallet,Completed
+TXN1568,2026-12-24,Fatima Iqbal,Monitor,Electronics,5,171.00,855.00,Mobile Wallet,Completed
+TXN1898,2026-12-20,Rayan Akhtar,Power Bank,Accessories,1,30.00,30.00,Bank Transfer,Completed
+TXN1319,2026-12-20,Ayesha Shah,Tablet,Electronics,3,262.50,787.50,Cash,Completed
+TXN1572,2026-12-10,Sara Raza,Router,Networking,2,68.25,136.50,Card,Completed
+TXN1949,2026-12-09,Omar Siddiqui,,Accessories,4,25.00,100.00,Card,Cancelled
+TXN1799,2026-12-19,Fatima Ali,Microphone,Accessories,1,78.75,78.75,Bank Transfer,Cancelled
+TXN1908,2026-12-22,Iqra Ahmed,Laptop Stand,Office,1,32.00,32.00,Card,Completed
+TXN1574,2026-12-03,Usman Khan,HDMI Adapter,Accessories,5,14.00,70.00,Card,Completed
+TXN1362,2026-12-25,Sara Farooq,Monitor,Electronics,5,171.00,855.00,Mobile Wallet,Completed
+TXN1690,2026-12-08,Saad Farooq,Tablet,Electronics,5,250.00,1250.00,Cash,Pending
+TXN1587,2026-12-20,Anaya Khan,Smartphone,Electronics,3,500.00,1500.00,Cash,Completed
+TXN1725,2026-12-30,Bilal Iqbal,USB Drive,Storage,1,12.00,12.00,Mobile Wallet,Completed
+TXN1165,2026-12-24,Noor Raza,HDMI Adapter,Accessories,2,13.30,26.60,Cash,Pending
+TXN1315,2026-12-01,Zain Shah,Router,Networking,1,65.00,65.00,Mobile Wallet,Completed
+TXN1566,2026-12-19,Umar Ahmed,Monitor,Electronics,1,180.00,180.00,Mobile Wallet,Completed
+TXN1874,2026-12-03,Adeel Butt,Tablet,Electronics,2,250.00,500.00,Bank Transfer,Completed
+TXN1321,2026-12-02,Zain Iqbal,Laptop Stand,Office,1,32.00,32.00,Bank Transfer,Completed
+TXN1701,2026-12-22,Saad Hussain,USB Cable,Accessories,5,5.00,25.00,Mobile Wallet,Pending
+TXN1775,2026-12-29,Zain Hussain,Router,Networking,2,68.25,136.50,Bank Transfer,Cancelled
+TXN1099,2026-12-11,Hira Akhtar,USB Cable,Accessories,4,5.00,20.00,Mobile Wallet,Completed
+TXN1326,2026-12-21,Laiba Ali,Headphones,Accessories,2,36.75,73.50,Mobile Wallet,Completed
+TXN1614,2026-12-01,Hassan Javed,Tablet,Electronics,5,250.00,1250.00,Card,Cancelled
+TXN1118,2026-12-22,Noor Malik,Laptop,Electronics,3,800.00,2400.00,Cash,Cancelled
+TXN1576,2026-12-29,Hamza Ali,Power Bank,Accessories,3,31.50,94.50,Card,Pending
+TXN1352,2026-12-09,Sara Chaudhry,HDMI Adapter,Accessories,4,14.00,56.00,Cash,Cancelled
+TXN1662,2026-12-10,Zoya Sheikh,Router,Networking,5,65.00,325.00,Bank Transfer,Completed
+TXN1846,2026-12-15,Adeel Hussain,HDMI Adapter,Accessories,3,13.30,39.90,Mobile Wallet,Cancelled
+TXN1591,2026-12-22,Noor Akhtar,Wireless Mouse,Accessories,1,25.00,25.00,Card,Pending
+TXN1932,2026-12-25,Maryam Chaudhry,Smartphone,Electronics,5,500.00,2500.00,Cash,Completed
+TXN1177,2026-12-09,Hamza Butt,HDMI Adapter,Accessories,1,14.00,14.00,Mobile Wallet,Completed
+TXN1157,2026-12-31,Maryam Javed,Laptop,Electronics,1,800.00,800.00,Bank Transfer,Completed
+TXN1658,2026-12-14,Laiba Shah,Webcam,Accessories,4,55.00,220.00,Mobile Wallet,Completed
+TXN1882,2026-12-09,Bilal Siddiqui,Printer,Office,1,150.00,150.00,Mobile Wallet,Completed
+TXN1776,2026-12-15,Maryam Ahmed,Monitor,Electronics,1,180.00,180.00,Bank Transfer,Completed
+TXN1440,2026-12-31,Hira Iqbal,HDMI Adapter,Accessories,2,14.00,28.00,Card,Cancelled
+TXN1068,2026-12-15,Maryam Javed,Keyboard,Accessories,-2,40.00,120.00,Card,Pending
+TXN1837,2026-12-02,Ahmed Malik,Headphones,Accessories,4,35.00,140.00,Mobile Wallet,Cancelled
+TXN1684,2026-12-10,Omar Hussain,HDMI Adapter,Accessories,2,14.00,28.00,Mobile Wallet,Cancelled
+TXN1036,2026-12-01,,Laptop Stand,Office,2,32.00,64.00,Bank Transfer,Cancelled
+TXN1923,2026-12-26,Fatima Ali,HDMI Adapter,Accessories,3,14.00,42.00,Bank Transfer,Cancelled
+TXN1354,2026-12-24,Omar Javed,USB Drive,Storage,2,12.00,24.00,Bank Transfer,Cancelled
+TXN1838,2026-12-27,Saad Ali,HDMI Adapter,  Accessories  ,1,14.00,14.00,Card,Completed
+TXN1585,2026-12-22,Noor Sheikh,Webcam,Accessories,1,55.00,55.00,Bank Transfer,Completed
+TXN1900,2026-12-16,Daniyal Ahmed,External SSD,Storage,3,99.75,299.25,Bank Transfer,Cancelled
+TXN1857,2026-12-20,Maryam Butt,Laptop,Electronics,3,840.00,2520.00,Card,Cancelled
+TXN1032,2026-12-14,Omar Malik,Smartphone,Electronics,1,500.00,500.00,Mobile Wallet,Completed
+TXN1130,2026-12-01,Hassan Iqbal,Tablet,Electronics,4,250.00,1000.00,Bank Transfer,Completed
+TXN1271,2026-12-13,Hassan Ahmed,Keyboard,Accessories,4,38.00,152.00,Mobile Wallet,Completed
+TXN1630,2026-12-23,Fatima Shah,USB Cable,Accessories,5,5.00,25.00,Mobile Wallet,Completed
+TXN1385,2026-12-14,Sara Javed,Monitor,Electronics,1,180.00,180.00,Card,Completed
+TXN1363,2026-12-26,Fatima Akhtar,Microphone,Accessories,3,78.75,236.25,Cash,Cancelled
+TXN1211,2026-12-10,Omar Farooq,USB Drive,Storage,2,11.40,22.80,Card,Pending
+TXN1270,2026-12-21,Ali Hussain,Desk Lamp,Office,5,28.00,140.00,Bank Transfer,Cancelled
+TXN1664,2026-12-10,Zain Siddiqui,Webcam,Accessories,1,57.75,57.75,Mobile Wallet,Pending
+TXN1958,2026-12-20,Omar Farooq,Laptop Stand,Office,4,33.60,134.40,Mobile Wallet,Completed
+TXN1336,2026-12-28,Maryam Butt,  Webcam  ,Accessories,3,52.25,156.75,Card,Completed
+TXN1450,2026-12-28,Zain Farooq,Keyboard,Accessories,4,42.00,168.00,Mobile Wallet,Pending
+TXN1351,2026-12-21,Laiba Farooq,Router,Networking,1,61.75,61.75,Cash,Completed
+TXN1025,2026-12-21,Noor Shah,External SSD,Storage,5,95.00,475.00,Bank Transfer,Pending
+TXN1670,2026-12-15,Anaya Akhtar,Power Bank,Accessories,2,30.00,60.00,Bank Transfer,Completed
+TXN1290,2026-12-26,Fatima Khan,External SSD,Storage,3,99.75,299.25,Card,Completed
+TXN1821,2026-12-06,Anaya Malik,USB Cable,Accessories,1,5.00,5.00,Card,Pending
+TXN1522,2026-12-08,Fatima Javed,Tablet,Electronics,3,262.50,787.50,Cash,  Completed  
+TXN1046,2026-12-13,Daniyal Malik,Laptop,Electronics,3,800.00,2400.00,Bank Transfer,Completed
+TXN1595,2026-12-07,Maham Raza,HDMI Adapter,Accessories,1,14.70,14.70,Cash,Completed
+TXN1910,2026-12-15,Ahmed Javed,Microphone,Accessories,2,75.00,150.00,Bank Transfer,Cancelled
+TXN1287,2026-12-05,,Power Bank,Accessories,3,30.00,90.00,Card,Completed
+TXN1421,2026-12-18,Omar Farooq,HDMI Adapter,Accessories,3,14.00,42.00,Bank Transfer,Pending
+TXN1005,2026-12-09,Hassan Ahmed,Smartphone,Electronics,5,500.00,2500.00,Bank Transfer,Completed
+TXN1113,2026-12-30,Zain Javed,Keyboard,Accessories,2,40.00,80.00,Bank Transfer,Pending
+TXN1688,2026-12-10,Daniyal Farooq,Headphones,Accessories,3,35.00,105.00,Mobile Wallet,Completed
+TXN1042,2026-12-21,Ahmed Butt,Webcam,Accessories,4,55.00,220.00,Mobile Wallet,Completed
+TXN1293,2026-12-20,Maham Ali,Webcam,Accessories,1,55.00,55.00,Cash,Cancelled
+TXN1041,2026-12-21,Omar Javed,Router,Networking,5,65.00,325.00,Card,Completed
+TXN1686,2026-12-27,Fatima Siddiqui,Wireless Mouse,Accessories,4,25.00,100.00,Cash,Completed
+TXN1797,2026-12-29,Hira Akhtar,Power Bank,Accessories,3,31.50,94.50,Mobile Wallet,Completed
+TXN1940,2026-12-30,Saad Shah,Webcam,Accessories,2,55.00,110.00,Bank Transfer,Completed
+TXN1782,2026-12-10,Rayan Raza,Headphones,Accessories,3,35.00,105.00,Card,Completed
+TXN1198,2026-12-13,Ayesha Shah,Wireless Mouse,Accessories,2,23.75,47.50,Mobile Wallet,Completed
+TXN1277,2026-12-25,Fatima Shah,Desk Lamp,Office,1,29.40,29.40,Mobile Wallet,Completed
+TXN1173,2026-12-08,Ayesha Hussain,External SSD,Storage,5,99.75,498.75,Bank Transfer,Completed
+TXN1401,2026-12-15,Usman Farooq,Monitor,Electronics,1,180.00,180.00,Card,Completed
+TXN1536,2026-12-18,Anaya Khan,Power Bank,Accessories,4,31.50,126.00,Card,Completed
+TXN1140,2026-12-17,Maryam Siddiqui,Smartphone,Electronics,2,500.00,1000.00,Mobile Wallet,Cancelled
+TXN1760,2026-12-04,Noor Raza,Monitor,Electronics,3,171.00,513.00,Cash,Cancelled
+TXN1347,2026-12-14,Hassan Akhtar,Printer,Office,3,142.50,427.50,Bank Transfer,Completed
+TXN1378,2026-12-30,Sara Ali,Smartphone,Electronics,2,500.00,1000.00,Card,Completed
+TXN1369,2026-12-02,Usman Farooq,Laptop Stand,Office,2,32.00,64.00,Cash,Cancelled
+TXN1858,2026-12-10,Hassan Ahmed,Monitor,Electronics,3,189.00,567.00,Mobile Wallet,Cancelled
+TXN1606,2026-12-26,Saad Ali,Tablet,Electronics,1,237.50,237.50,Bank Transfer,Completed
+TXN1571,2026-12-05,Adeel Khan,Smartphone,Electronics,2,500.00,1000.00,Card,Completed
+TXN1415,2026-12-13,Maryam Butt,Printer,Office,3,142.50,427.50,Bank Transfer,Completed
+TXN1333,2026-12-05,Ali Shah,Headphones,Accessories,2,33.25,66.50,Bank Transfer,Pending
+TXN1862,2026-12-21,Sara Hussain,Microphone,Accessories,2,75.00,150.00,Mobile Wallet,Completed
+TXN1040,2026-12-29,Laiba Iqbal,USB Drive,Storage,1,12.00,12.00,Cash,Completed
+TXN1594,2026-12-27,Fatima Akhtar,External SSD,Storage,4,95.00,380.00,Card,Completed
+TXN1672,2026-12-30,Rayan Malik,Headphones,Accessories,1,35.00,35.00,Cash,Completed
+TXN1787,2026-12-01,Fatima Siddiqui,Router,Networking,1,68.25,68.25,Card,Pending
+TXN1297,2026-12-24,Zoya Raza,External SSD,Storage,5,95.00,475.00,Mobile Wallet,Completed
+TXN1234,2026-12-09,Adeel Butt,HDMI Adapter,Accessories,1,14.70,14.70,Cash,  Completed  
+TXN1879,2026-12-21,Ayesha Ali,Power Bank,Accessories,1,28.50,28.50,Mobile Wallet,Pending
+TXN1259,2026-12-13,Maryam Chaudhry,Router,Networking,2,65.00,130.00,Mobile Wallet,Pending
+TXN1247,2026-12-17,Ahmed Farooq,Printer,Office,2,157.50,327.50,Cash,Cancelled
+TXN1408,2026-12-07,Sara Akhtar,USB Drive,Storage,1,12.00,12.00,Bank Transfer,Completed
+TXN1546,2026-12-27,Maham Sheikh,Headphones,Accessories,3,33.25,99.75,Mobile Wallet,Completed
+TXN1023,2026-12-30,Ahmed Javed,Keyboard,Accessories,1,40.00,40.00,Bank Transfer,Completed
+TXN1496,2026-12-14,Zoya Chaudhry,Power Bank,Accessories,5,30.00,150.00,Cash,Completed
+TXN1200,2026-12-31,Ayesha Siddiqui,HDMI Adapter,Accessories,3,13.30,39.90,Cash,Completed
+TXN1189,2026-12-25,Laiba Javed,HDMI Adapter,Accessories,1,14.00,14.00,Mobile Wallet,Completed
+TXN1774,2026-12-19,Iqra Sheikh,External SSD,Storage,2,99.75,199.50,Card,Pending
+TXN1132,2026-12-12,Umar Ahmed,USB Drive,Storage,2,12.00,24.00,Bank Transfer,Cancelled
+TXN1903,2026-12-21,Fatima Sheikh,External SSD,Storage,3,95.00,285.00,Cash,Pending
+TXN1462,2026-12-01,Saad Ahmed,External SSD,Storage,2,95.00,190.00,Bank Transfer,Pending
+TXN1736,2026-12-11,Ali Butt,USB Cable,Accessories,4,5.00,20.00,Bank Transfer,Completed
+TXN1499,2026-12-14,Rayan Butt,External SSD,Storage,2,95.00,190.00,Cash,Completed
+TXN1092,2026-12-10,Rayan Chaudhry,USB Cable,Accessories,4,5.00,20.00,Card,Pending
+TXN1573,2026-12-24,Adeel Butt,HDMI Adapter,Accessories,1,14.00,14.00,Bank Transfer,Completed
+TXN1719,2026-12-19,Ali Khan,Wireless Mouse,Accessories,-2,25.00,75.00,Mobile Wallet,Cancelled
+TXN1920,2026-12-31,Usman Akhtar,Power Bank,Accessories,2,30.00,60.00,Card,Cancelled
+TXN1106,2026-12-08,Laiba Farooq,Monitor,Electronics,4,180.00,720.00,Card,Cancelled
+TXN1811,2026-12-09,Umar Akhtar,USB Drive,Storage,1,12.00,12.00,Mobile Wallet,Completed
+TXN1645,2026-12-02,Fatima Raza,Desk Lamp,Office,4,28.00,112.00,Mobile Wallet,Completed
+TXN1583,2026-12-21,Usman Siddiqui,Monitor,Electronics,1,171.00,171.00,Bank Transfer,Cancelled
+TXN1819,2026-12-16,Laiba Malik,Headphones,Accessories,3,33.25,99.75,Mobile Wallet,Completed
+TXN1692,2026-12-09,Maryam Ali,Laptop Stand,Office,3,32.00,96.00,Mobile Wallet,Completed
+TXN1065,2026-12-12,Laiba Chaudhry,Microphone,Accessories,2,75.00,150.00,Card,Cancelled
+TXN1082,2026-12-03,Hira Chaudhry,Microphone,Accessories,5,75.00,375.00,Cash,Pending
+TXN1402,2026-12-24,Maham Shah,Wireless Mouse,Accessories,1,25.00,25.00,Cash,Completed
+TXN1700,2026-12-16,Hira Raza,Smartphone,Electronics,2,525.00,1050.00,Bank Transfer,Completed
+TXN1955,2026-12-05,Rayan Malik,Laptop Stand,Office,4,33.60,134.40,Cash,Pending
+TXN1251,2026-12-09,Bilal Ahmed,Smartphone,Electronics,1,525.00,525.00,Mobile Wallet,Pending
+TXN1486,2026-12-30,Saad Sheikh,USB Cable,Accessories,1,5.25,5.25,Card,Completed
+TXN1340,2026-12-27,Usman Siddiqui,Laptop,Electronics,3,840.00,2520.00,Card,Completed
+TXN1244,2026-12-10,Ali Ali,Monitor,Electronics,3,180.00,540.00,Mobile Wallet,Completed
+TXN1693,2026-12-19,Omar Ahmed,Monitor,Electronics,3,180.00,540.00,Cash,Completed
+TXN1197,2026-12-07,Daniyal Akhtar,Monitor,Electronics,1,189.00,189.00,Cash,Completed
+TXN1489,2026-12-03,Maryam Javed,External SSD,Storage,1,90.25,90.25,Mobile Wallet,Completed
+TXN1039,2026-12-21,Ahmed Chaudhry,Router,Networking,4,65.00,260.00,Cash,Cancelled
+TXN1865,2026-12-02,Ali Akhtar,Laptop,Electronics,-2,760.00,760.00,Cash,Cancelled
+TXN1660,2026-12-19,Laiba Shah,Monitor,Electronics,1,180.00,180.00,Card,Completed
+TXN1691,2026-12-03,Ahmed Malik,External SSD,Storage,2,90.25,180.50,Card,Pending
+TXN1802,2026-12-30,Usman Akhtar,HDMI Adapter,Accessories,5,14.00,70.00,Cash,Completed
+TXN1896,2026-12-10,Adeel Khan,USB Cable,Accessories,5,5.00,25.00,Card,Cancelled
+TXN1213,2026-12-21,Daniyal Raza,Laptop Stand,Office,2,30.40,60.80,Cash,Cancelled
+TXN1941,2026-12-23,Laiba Siddiqui,USB Cable,Accessories,2,4.75,9.50,Mobile Wallet,Pending
+TXN1842,2026-12-25,Ahmed Ahmed,Power Bank,Accessories,5,30.00,150.00,Bank Transfer,Completed
+TXN1088,2026-12-13,Usman Shah,Power Bank,Accessories,1,30.00,30.00,Cash,Completed
+TXN1492,2026-12-25,Adeel Shah,USB Drive,Storage,4,12.60,50.40,Bank Transfer,Pending
+TXN1412,2026-12-13,Saad Siddiqui,USB Drive,Storage,1,12.00,12.00,Cash,Completed
+TXN1739,2026-12-26,Iqra Siddiqui,Webcam,Accessories,2,57.75,115.50,Card,Completed
+TXN1770,2026-12-07,Maham Ahmed,Tablet,Electronics,3,250.00,750.00,Card,Pending
+TXN1103,2026-12-11,Usman Khan,Power Bank,Accessories,4,30.00,120.00,Mobile Wallet,Completed
+TXN1136,2026-12-19,Zoya Hussain,Monitor,Electronics,1,180.00,180.00,Mobile Wallet,Completed
+TXN1802,2026-12-30,Usman Akhtar,HDMI Adapter,Accessories,5,14.00,70.00,Cash,Completed
+TXN1507,2026-12-21,Adeel Javed,Laptop,Electronics,3,840.00,2520.00,Bank Transfer,Completed
+TXN1139,2026-12-24,Ahmed Khan,USB Drive,Storage,3,12.00,36.00,Card,Completed
+TXN1070,2026-12-22,Hamza Chaudhry,Webcam,Accessories,-2,55.00,165.00,Card,Completed
+TXN1302,2026-12-09,Bilal Chaudhry,Webcam,Accessories,3,57.75,173.25,Mobile Wallet,Cancelled
+TXN1206,2026-12-18,Noor Iqbal,External SSD,Storage,2,95.00,190.00,Card,Completed
+TXN1640,2026-12-26,Iqra Chaudhry,Power Bank,Accessories,1,30.00,30.00,Mobile Wallet,Pending
+TXN1323,2026-12-17,Zoya Ali,Wireless Mouse,Accessories,3,25.00,75.00,Card,Completed
+TXN1832,2026-12-01,Adeel Raza,Router,Networking,3,65.00,195.00,Mobile Wallet,Pending
+TXN1780,2026-12-27,Hira Malik,HDMI Adapter,Accessories,1,14.00,14.00,Card,Cancelled
+TXN1871,2026-12-20,Fatima Iqbal,Power Bank,Accessories,4,30.00,120.00,Bank Transfer,Completed
+TXN1304,2026-12-02,Usman Raza,Desk Lamp,Office,5,28.00,140.00,Bank Transfer,Completed
+TXN1772,2026-12-24,Laiba Ali,Laptop,Electronics,5,840.00,4200.00,Cash,Pending
+TXN1457,2026-12-09,Zain Iqbal,Laptop,Electronics,2,800.00,1600.00,Card,Completed
+TXN1933,2026-12-26,Usman Javed,Microphone,Accessories,2,75.00,150.00,Mobile Wallet,Completed
+TXN1627,2026-12-08,Saad Ali,Tablet,Electronics,3,262.50,787.50,Bank Transfer,Completed
+TXN1252,2026-12-04,Rayan Javed,Smartphone,Electronics,2,475.00,950.00,Mobile Wallet,Cancelled
+TXN1161,2026-12-08,Ali Khan,Webcam,Accessories,5,55.00,275.00,Card,Completed
+TXN1072,2026-12-19,Saad Chaudhry,Monitor,Electronics,5,180.00,900.00,Mobile Wallet,Completed
+TXN1387,2026-12-31,Hassan Khan,USB Cable,Accessories,4,4.75,19.00,Bank Transfer,Completed
+TXN1100,2026-12-16,Umar Farooq,Monitor,Electronics,2,171.00,342.00,Cash,Completed
+TXN1639,2026-12-22,Hamza Ahmed,Webcam,Accessories,2,55.00,110.00,Bank Transfer,Cancelled
+TXN1196,2026-12-17,Zain Iqbal,Router,Networking,1,68.25,68.25,Card,Completed
+TXN1178,2026-12-04,Zain Siddiqui,Tablet,Electronics,4,250.00,1000.00,Card,Completed
+TXN1484,2026-12-13,Umar Khan,Monitor,Electronics,3,189.00,567.00,Bank Transfer,Cancelled
+TXN1895,2026-12-11,Iqra Butt,Laptop Stand,Office,5,32.00,160.00,Card,Cancelled
+TXN1240,2026-12-16,Hassan Farooq,Tablet,Electronics,5,262.50,1312.50,Cash,Cancelled
+TXN1126,2026-12-29,Maham Farooq,Headphones,Accessories,2,35.00,70.00,Bank Transfer,Completed
+TXN1479,2026-12-01,Ayesha Iqbal,External SSD,Storage,5,95.00,475.00,Mobile Wallet,Pending
+TXN1075,2026-12-21,Hassan Raza,Wireless Mouse,Accessories,5,23.75,118.75,Mobile Wallet,Cancelled
+TXN1057,2026-12-31,Adeel Malik,USB Cable,Accessories,4,4.75,19.00,Mobile Wallet,Completed
+TXN1037,2026-12-19,Umar Raza,Tablet,Electronics,2,237.50,475.00,Cash,Pending
+TXN1695,2026-12-28,Adeel Ali,Headphones,Accessories,2,33.25,66.50,Mobile Wallet,Pending
+TXN1740,2026-12-13,Zain Hussain,Smartphone,Electronics,1,500.00,500.00,Mobile Wallet,Completed
+TXN1931,2026-12-11,Maham Iqbal,Smartphone,Electronics,1,500.00,500.00,Card,Pending
+TXN1199,2026-12-28,Ayesha Akhtar,Keyboard,Accessories,5,38.00,190.00,Mobile Wallet,Completed
+TXN1179,2026-12-30,Zain Hussain,HDMI Adapter,Accessories,1,13.30,13.30,Bank Transfer,Completed
+TXN1545,2026-12-01,Ali Khan,Laptop Stand,Office,1,30.40,30.40,Card,Completed
+TXN1464,2026-12-02,Zoya Chaudhry,Laptop Stand,Office,5,32.00,160.00,Cash,Pending
+TXN1331,2026-12-25,Saad Malik,Monitor,Electronics,3,180.00,540.00,Bank Transfer,Completed
+TXN1209,2026-12-14,Anaya Sheikh,Smartphone,Electronics,3,500.00,1500.00,Bank Transfer,Cancelled
+TXN1360,2026-12-11,Sara Chaudhry,Laptop Stand,Office,1,32.00,32.00,Bank Transfer,Cancelled
+TXN1308,2026-12-19,Laiba Malik,Laptop Stand,Office,2,33.60,67.20,Card,Pending
+TXN1317,2026-12-23,Ahmed Malik,Laptop,Electronics,1,840.00,840.00,Bank Transfer,Pending
+TXN1455,2026-12-07,Zoya Khan,Keyboard,Accessories,2,42.00,104.00,Bank Transfer,Completed
+TXN1236,2026-12-14,Ali Butt,Keyboard,Accessories,2,42.00,84.00,Card,Pending
+TXN1224,2026-12-11,Anaya Ahmed,Microphone,Accessories,5,75.00,375.00,Cash,Completed
+TXN1342,2026-12-26,,Webcam,Accessories,2,55.00,110.00,Mobile Wallet,Completed
+TXN1026,2026-12-04,Umar Raza,Router,Networking,3,61.75,185.25,Bank Transfer,Completed
+TXN1386,2026-12-12,Ali Khan,Printer,Office,5,150.00,750.00,Cash,Pending
+TXN1166,2026-12-14,Daniyal Malik,,Electronics,2,250.00,500.00,Mobile Wallet,Cancelled
+TXN1327,2026-12-08,Iqra Malik,Keyboard,Accessories,2,40.00,80.00,Mobile Wallet,Pending
+TXN1601,2026-12-03,Ahmed Akhtar,USB Cable,Accessories,5,5.00,25.00,Card,Completed
+TXN1384,2026-12-10,Hira Iqbal,Power Bank,Accessories,3,-50.00,85.50,Mobile Wallet,Completed
+TXN1009,2026-12-16,Usman Iqbal,Webcam,Accessories,1,52.25,52.25,Bank Transfer,Cancelled
+TXN1544,2026-12-02,Noor Khan,HDMI Adapter,Accessories,4,13.30,53.20,Card,Completed
+TXN1123,2026-12-10,Maham Siddiqui,Printer,Office,5,157.50,787.50,Bank Transfer,Completed
+TXN1203,2026-12-09,Fatima Ahmed,Monitor,Electronics,4,180.00,720.00,Cash,Pending
+TXN1824,2026-12-22,Ayesha Chaudhry,Webcam,Accessories,5,52.25,261.25,Mobile Wallet,Cancelled
+TXN1501,2026-12-12,Rayan Butt,Microphone,Accessories,4,78.75,315.00,Bank Transfer,Completed
+TXN1257,2026-12-24,Anaya Shah,Router,Networking,1,61.75,61.75,Bank Transfer,Completed
+TXN1729,2026-12-23,Adeel Khan,Tablet,Electronics,4,250.00,1000.00,Cash,Completed
+TXN1102,not-a-date,Noor Butt,Microphone,Accessories,1,75.00,75.00,Cash,Cancelled
+TXN1943,2026-12-27,Hassan Sheikh,Microphone,Accessories,4,75.00,300.00,Card,Cancelled
+TXN1553,2026-12-19,Anaya Raza,External SSD,Storage,2,95.00,190.00,Cash,Cancelled
+TXN1625,2026-12-17,Daniyal Siddiqui,Microphone,Accessories,3,71.25,213.75,Mobile Wallet,Pending
+TXN1307,2026-12-03,Ali Akhtar,USB Drive,Storage,1,12.00,12.00,Bank Transfer,Completed
+TXN1527,2026-12-13,Maryam Malik,USB Drive,Storage,2,12.00,24.00,Cash,Pending
+TXN1928,2026-12-29,Ayesha Siddiqui,Laptop Stand,Office,5,33.60,168.00,Mobile Wallet,Cancelled
+TXN1815,2026-12-11,Zoya Chaudhry,Headphones,Accessories,2,36.75,73.50,Mobile Wallet,Cancelled
+TXN1231,2026-12-24,Anaya Malik,Monitor,Electronics,3,180.00,540.00,Bank Transfer,Completed
+TXN1062,2026-12-17,Ali Shah,HDMI Adapter,Accessories,4,14.70,58.80,Bank Transfer,Pending
+TXN1825,2026-12-22,Maham Siddiqui,USB Drive,Storage,2,abc,24.00,Bank Transfer,Completed
+TXN1626,2026-12-28,Hamza Ahmed,Power Bank,Accessories,5,30.00,150.00,Card,Pending
+TXN1559,2026-12-05,Ayesha Malik,Microphone,Accessories,2,75.00,150.00,Bank Transfer,Cancelled
+TXN1314,2026-12-23,Daniyal Iqbal,USB Cable,Accessories,4,5.00,20.00,Cash,Completed
+TXN1540,2026-12-01,Ahmed Akhtar,Power Bank,Accessories,5,28.50,142.50,Bank Transfer,Pending
+TXN1783,2026-12-14,Hira Malik,Keyboard,Accessories,3,42.00,126.00,Card,Completed
+TXN1764,2026-12-12,Sara Hussain,,Storage,5,12.00,60.00,Bank Transfer,Cancelled
+TXN1669,2026-12-29,Zain Hussain,Wireless Mouse,Accessories,1,25.00,25.00,Mobile Wallet,Completed
+TXN1310,2026-12-29,Hira Raza,Microphone,Accessories,2,75.00,150.00,Mobile Wallet,Completed
+TXN1453,2026-12-05,Hamza Iqbal,USB Drive,Storage,1,11.40,11.40,Mobile Wallet,Completed
+TXN1044,2026-12-23,Saad Farooq,Webcam,Accessories,5,55.00,275.00,Bank Transfer,Completed
+TXN1863,2026-12-18,Ayesha Shah,Smartphone,Electronics,4,525.00,2100.00,Cash,Cancelled
+TXN1205,2026-12-09,Umar Sheikh,Router,Networking,1,61.75,81.75,Card,Completed
+TXN1850,2026-12-16,Noor Malik,USB Drive,Storage,3,12.00,36.00,Cash,Completed
+TXN1851,2026-12-10,,Smartphone,Electronics,4,500.00,2000.00,Mobile Wallet,Completed
+TXN1596,2026-12-07,Hassan Shah,Microphone,Accessories,5,71.25,356.25,Card,Completed
+TXN1959,2026-12-16,Maryam Farooq,Wireless Mouse,Accessories,5,25.00,125.00,Card,Completed
+TXN1953,2026-12-08,,External SSD,Storage,1,95.00,95.00,Mobile Wallet,Completed
+TXN1434,2026-12-23,Umar Javed,Router,Networking,4,61.75,247.00,Mobile Wallet,Completed
+TXN1452,2026-12-30,Maham Butt,Laptop,Electronics,4,800.00,3200.00,Bank Transfer,Pending
+TXN1447,2026-12-05,Bilal Javed,Headphones,Accessories,1,35.00,35.00,Mobile Wallet,Completed
+TXN1650,2026-12-23,Noor Khan,Keyboard,Accessories,3,40.00,120.00,Card,Completed
+TXN1551,2026-12-29,Adeel Sheikh,USB Cable,Accessories,5,5.00,25.00,Mobile Wallet,Cancelled
+TXN1557,2026-12-25,Hassan Sheikh,Desk Lamp,Office,4,28.00,112.00,Bank Transfer,Completed
+TXN1303,2026-12-01,Hamza Shah,Power Bank,Accessories,5,30.00,150.00,Mobile Wallet,Completed
+TXN1430,2026-12-10,Omar Sheikh,Desk Lamp,Office,2,28.00,56.00,Bank Transfer,Completed
+TXN1737,2026-12-29,Noor Chaudhry,Wireless Mouse,Accessories,2,23.75,47.50,Card,Completed
+TXN1611,2026-12-29,Sara Ali,Keyboard,Accessories,1,40.00,40.00,Cash,Completed
+TXN1152,2026-12-04,Hira Shah,Router,Networking,5,65.00,325.00,Mobile Wallet,  Completed  
+TXN1538,2026-12-05,Rayan Siddiqui,Printer,Office,1,157.50,157.50,Cash,Completed
+TXN1294,2026-12-14,Usman Raza,Microphone,Accessories,3,71.25,213.75,Bank Transfer,Pending
+TXN1391,2026-12-16,Maryam Sheikh,Wireless Mouse,Accessories,3,25.00,75.00,Mobile Wallet,Completed
+TXN1243,2026-12-04,,Power Bank,Accessories,5,30.00,150.00,Card,Completed
+TXN1604,2026-12-26,Zoya Chaudhry,Power Bank,Accessories,3,30.00,90.00,Bank Transfer,Completed
+TXN1114,2026-12-06,Daniyal Raza,Laptop Stand,Office,1,32.00,32.00,Mobile Wallet,Completed
+TXN1085,2026-12-28,Anaya Siddiqui,HDMI Adapter,Accessories,2,abc,28.00,Mobile Wallet,Cancelled
+TXN1529,2026-12-03,Hamza Malik,HDMI Adapter,Accessories,4,14.00,56.00,Cash,Cancelled
+TXN1080,2026-12-18,Laiba Hussain,Laptop,Electronics,3,800.00,2400.00,Mobile Wallet,Completed
+TXN1283,2026-12-14,Maryam Siddiqui,Wireless Mouse,Accessories,1,25.00,25.00,Cash,Completed
+TXN1683,2026-12-13,Usman Hussain,USB Cable,Accessories,5,5.25,26.25,Card,Completed
+TXN1210,2026-12-05,Hamza Raza,Router,Networking,3,65.00,195.00,Cash,Completed
+TXN1628,2026-12-22,Bilal Akhtar,External SSD,Storage,3,95.00,285.00,Card,Cancelled
+TXN1935,2026-12-17,Iqra Hussain,Headphones,Accessories,3,35.00,105.00,Card,Completed
+TXN1599,2026-12-18,Hira Sheikh,External SSD,Storage,5,95.00,475.00,Mobile Wallet,Completed
+TXN1174,2026-12-16,Maryam Ahmed,Monitor,Electronics,4,180.00,740.00,Mobile Wallet,Completed
+TXN1052,2026-12-07,Zoya Farooq,Microphone,Accessories,3,75.00,225.00,Cash,Cancelled
+TXN1889,2026-12-08,Ali Hussain,HDMI Adapter,Accessories,1,14.00,14.00,Bank Transfer,Completed
+TXN1491,2026-12-13,Daniyal Raza,Monitor,Electronics,4,189.00,756.00,Card,Completed
+TXN1204,2026-12-17,Laiba Ali,External SSD,Storage,2,95.00,190.00,Card,Cancelled
+TXN1175,2026-12-10,Umar Siddiqui,External SSD,Storage,2,99.75,199.50,Card,Completed
+TXN1535,2026-12-05,Hira Shah,Tablet,Electronics,3,250.00,750.00,Bank Transfer,Completed
+TXN1803,2026-12-03,Omar Khan,Microphone,Accessories,4,75.00,300.00,Card,Completed
+TXN1038,2026-12-02,Bilal Javed,Monitor,Electronics,4,171.00,684.00,Card,Pending
+TXN1406,2026-12-18,Zoya Malik,Microphone,Accessories,4,75.00,300.00,Bank Transfer,Cancelled
+TXN1474,2026-12-02,Ayesha Siddiqui,USB Cable,Accessories,3,5.25,15.75,Bank Transfer,Completed
+TXN1817,2026-12-25,Rayan Ali,Tablet,Electronics,5,237.50,1187.50,Bank Transfer,Completed
+TXN1938,2026-12-09,Ahmed Chaudhry,Smartphone,Electronics,5,500.00,2500.00,Cash,Completed
+TXN1827,2026-12-04,Zoya Iqbal,Microphone,Accessories,3,75.00,225.00,Bank Transfer,Completed
+TXN1432,2026-12-08,Hamza Iqbal,Microphone,Accessories,4,75.00,300.00,Bank Transfer,Cancelled
+TXN1853,2026-12-26,Bilal Iqbal,Laptop,Electronics,4,800.00,3200.00,Card,Completed
+TXN1956,2026-12-07,Adeel Akhtar,HDMI Adapter,Accessories,4,14.00,56.00,Bank Transfer,Completed
+TXN1549,2026-12-07,Anaya Chaudhry,Desk Lamp,Office,2,28.00,56.00,Mobile Wallet,Cancelled
+TXN1483,2026-12-16,Zoya Akhtar,Webcam,Accessories,1,55.00,55.00,Cash,Completed
+TXN1957,2026-12-27,Zain Butt,Router,Networking,2,65.00,130.00,Mobile Wallet,Completed
+TXN1490,2026-12-21,Hira Javed,Smartphone,Electronics,4,525.00,2100.00,Bank Transfer,Completed
+TXN1970,2026-12-06,Ayesha Malik,Keyboard,Accessories,4,40.00,160.00,Cash,Completed
+TXN1804,2026-12-05,Daniyal Butt,Printer,Office,4,150.00,600.00,Bank Transfer,Completed
+TXN1398,2026-12-22,Umar Akhtar,Router,Networking,3,61.75,185.25,Bank Transfer,Pending
+TXN1922,2026-12-28,Iqra Chaudhry,Power Bank,Accessories,1,30.00,30.00,Card,Cancelled
+TXN1813,2026-12-15,Ali Malik,USB Cable,Accessories,2,5.25,10.50,Cash,Completed
+TXN1975,2026-12-05,Hassan Ali,Webcam,Accessories,2,57.75,115.50,Mobile Wallet,Completed
+TXN1807,2026-12-10,Hamza Ahmed,Desk Lamp,Office,2,28.00,56.00,Bank Transfer,Cancelled
+TXN1864,2026-12-16,Hassan Shah,Wireless Mouse,Accessories,4,26.25,105.00,Card,Completed
+TXN1073,2026-12-22,Bilal Hussain,Printer,Office,3,157.50,472.50,Bank Transfer,Pending
+TXN1407,2026-12-19,Zoya Ahmed,USB Drive,Storage,1,11.40,11.40,Bank Transfer,Pending
+TXN1081,2026-12-21,Bilal Akhtar,Laptop,Electronics,2,800.00,1600.00,Mobile Wallet,Completed
+TXN1909,2026-12-15,Sara Javed,Webcam,Accessories,5,52.25,261.25,Bank Transfer,Completed
+TXN1976,2026-12-14,Laiba Raza,USB Cable,Accessories,1,5.25,12.25,Bank Transfer,Completed
+TXN1148,2026-12-19,Hamza Khan,Webcam,Accessories,3,55.00,165.00,Cash,Completed
+TXN1124,2026-12-13,Maham Sheikh,Router,Networking,2,65.00,130.00,Card,Cancelled
+TXN1233,2026-12-17,Sara Akhtar,Wireless Mouse,Accessories,5,23.75,118.75,Card,Completed
+TXN1647,2026-12-11,Maham Malik,Desk Lamp,Office,2,29.40,58.80,Mobile Wallet,Completed
+TXN1859,2026-12-23,Hira Siddiqui,External SSD,Storage,3,95.00,305.00,Card,Pending
+TXN1116,2026-12-07,Saad Malik,Laptop,Electronics,3,800.00,2400.00,Cash,Cancelled
+TXN1377,2026-12-24,Laiba Shah,Wireless Mouse,Accessories,1,25.00,25.00,Bank Transfer,Completed
+TXN1249,2026-12-13,Daniyal Siddiqui,Power Bank,Accessories,3,30.00,97.00,Card,Completed
+TXN1242,2026-12-30,Bilal Sheikh,Smartphone,Electronics,1,500.00,500.00,Bank Transfer,Pending
+TXN1541,2026-12-17,Ali Chaudhry,Printer,Office,3,150.00,450.00,Card,Completed
+TXN1186,2026-12-27,Umar Shah,Tablet,Electronics,4,250.00,1000.00,Mobile Wallet,Pending
+TXN1834,2026-12-17,Maryam Hussain,HDMI Adapter,Accessories,2,14.00,28.00,Cash,Cancelled
+TXN1509,2026-12-15,Umar Siddiqui,HDMI Adapter,Accessories,2,13.30,26.60,Card,Pending
+TXN1644,2026-12-10,Bilal Ahmed,Router,Networking,1,65.00,65.00,Cash,Completed
+TXN1631,2026-12-23,Laiba Ahmed,Desk Lamp,Office,1,28.00,28.00,Mobile Wallet,Completed
+TXN1973,2026-12-07,Umar Chaudhry,Power Bank,Accessories,3,30.00,90.00,Mobile Wallet,Completed
+TXN1649,2026-12-19,Laiba Butt,Router,Networking,4,65.00,260.00,Card,Cancelled
+TXN1371,2026-12-14,Umar Butt,Wireless Mouse,Accessories,3,25.00,75.00,Cash,Completed
+TXN1056,2026-12-19,Ahmed Javed,Tablet,  Electronics  ,2,250.00,500.00,Card,Pending
+TXN1844,2026-12-02,Fatima Malik,Desk Lamp,Office,2,26.60,53.20,Cash,Cancelled
+TXN1202,2026-12-14,Rayan Ali,Printer,Office,3,150.00,450.00,Card,Completed
+TXN1324,2026-12-01,Maryam Ahmed,Laptop,Electronics,2,840.00,1680.00,Card,Completed
+TXN1830,2026-12-09,Daniyal Ahmed,USB Cable,Accessories,3,5.00,15.00,Mobile Wallet,Completed
+TXN1707,2026-12-20,Ayesha Malik,External SSD,Storage,2,95.00,190.00,Mobile Wallet,Completed
+TXN1015,2026-12-24,Maryam Khan,Smartphone,Electronics,3,500.00,1500.00,Card,Pending
+TXN1666,2026-12-04,Umar Butt,Router,Networking,3,65.00,195.00,Bank Transfer,Cancelled
+TXN1469,2026-12-27,Noor Chaudhry,Headphones,Accessories,2,36.75,73.50,Mobile Wallet,Pending
+TXN1059,2026-12-25,Ali Shah,Router,Networking,4,65.00,260.00,Mobile Wallet,Cancelled
+TXN1610,2026-12-13,Fatima Butt,Microphone,Accessories,2,78.75,157.50,Cash,Completed
+TXN1924,2026-12-28,Usman Butt,Laptop,Electronics,2,800.00,1600.00,Mobile Wallet,Completed
+TXN1417,2026-12-14,Ahmed Khan,Microphone,Accessories,4,75.00,300.00,Mobile Wallet,Completed
+TXN1876,2026-12-22,Rayan Iqbal,Router,Networking,2,65.00,130.00,Mobile Wallet,Completed
+TXN1144,2026-12-17,Ayesha Khan,Keyboard,Accessories,4,40.00,160.00,Mobile Wallet,Completed
+TXN1723,2026-12-15,Saad Javed,Smartphone,Electronics,4,500.00,2000.00,Mobile Wallet,Pending
+TXN1392,2026-12-16,Bilal Raza,USB Cable,Accessories,3,5.00,15.00,Card,Pending
+TXN1473,2026-12-02,Bilal Iqbal,Microphone,Accessories,4,75.00,300.00,Card,Cancelled
+TXN1443,2026-12-01,Maham Raza,Router,Networking,2,68.25,136.50,Card,Completed
+TXN1395,2026-12-29,Hira Chaudhry,,Office,4,28.00,112.00,Card,Cancelled
+TXN1715,2026-12-06,Maryam Malik,HDMI Adapter,Accessories,1,13.30,13.30,Cash,Completed
+TXN1167,2026-12-10,Noor Siddiqui,Printer,Office,5,150.00,750.00,Card,Pending
+TXN1245,2026-12-18,Saad Malik,Keyboard,Accessories,4,38.00,152.00,Mobile Wallet,Completed
+TXN1969,2026-12-25,Zoya Ahmed,Desk Lamp,Office,2,26.60,53.20,Card,Completed
+TXN1944,2026-12-09,Ayesha Siddiqui,Wireless Mouse,Accessories,1,23.75,23.75,Bank Transfer,Completed
+TXN1577,2026-12-10,Hamza Ahmed,Tablet,Electronics,1,237.50,237.50,Card,Completed
+TXN1659,2026-12-16,Noor Akhtar,Smartphone,Electronics,2,500.00,1000.00,Card,Completed
+TXN1550,2026-12-27,Bilal Shah,Desk Lamp,Office,4,29.40,117.60,Cash,Completed
+TXN1301,2026-12-28,Zain Javed,Power Bank,Accessories,3,31.50,94.50,Cash,Completed
+TXN1127,2026-12-10,Anaya Butt,Headphones,Accessories,3,35.00,105.00,Card,Pending
+TXN1235,2026-12-10,Zoya Ali,Tablet,Electronics,1,250.00,250.00,Card,Cancelled
+TXN1752,2026-12-12,Usman Malik,Microphone,Accessories,5,75.00,375.00,Bank Transfer,Cancelled
+TXN1276,2026-12-02,Ahmed Akhtar,USB Drive,Storage,3,12.00,36.00,Bank Transfer,Cancelled
+TXN1061,2026-12-12,Zoya Akhtar,  Desk Lamp  ,Office,2,28.00,56.00,Card,Cancelled
+TXN1045,2026-12-30,Saad Farooq,Laptop Stand,Office,5,32.00,160.00,Bank Transfer,Pending
+TXN1809,2026-12-27,Daniyal Akhtar,Printer,Office,4,150.00,600.00,Mobile Wallet,Pending
+TXN1751,2026-12-24,,Keyboard,Accessories,3,42.00,126.00,Bank Transfer,Completed
+TXN1439,2026-12-17,Usman Raza,Webcam,Accessories,3,52.25,156.75,Mobile Wallet,Completed
+TXN1456,2026-12-12,Daniyal Chaudhry,Printer,Office,2,150.00,300.00,Bank Transfer,Cancelled
+TXN1376,2026-12-05,Umar Ali,Desk Lamp,Office,3,28.00,84.00,Card,Pending
+TXN1906,2026-12-05,Ali Akhtar,USB Cable,Accessories,5,5.25,26.25,Bank Transfer,Completed
+TXN1231,2026-12-24,Anaya Malik,Monitor,Electronics,3,180.00,540.00,Bank Transfer,Completed
+TXN1845,2026-12-01,Zain Shah,USB Cable,Accessories,5,5.00,25.00,Cash,Completed
+TXN1183,2026-12-31,Adeel Raza,Monitor,Electronics,5,180.00,900.00,Cash,Pending
+TXN1500,2026-12-20,Ayesha Farooq,Monitor,Electronics,2,180.00,360.00,Bank Transfer,Completed
+TXN1855,2026-12-12,Fatima Akhtar,Webcam,Accessories,2,55.00,110.00,Mobile Wallet,Pending
+TXN1968,2026-12-08,Bilal Siddiqui,Headphones,Accessories,3,33.25,99.75,Mobile Wallet,Cancelled
+TXN1860,2026-12-03,Zoya Ali,Wireless Mouse,Accessories,2,25.00,50.00,Bank Transfer,Completed
+TXN1884,2026-12-10,Maryam Farooq,Laptop Stand,Office,4,30.40,121.60,Bank Transfer,Pending
+TXN1651,2026-12-06,Saad Siddiqui,HDMI Adapter,Accessories,3,14.70,44.10,Mobile Wallet,Completed
+TXN1622,2026-12-01,Hira Butt,Headphones,Accessories,5,35.00,175.00,Card,Cancelled
+TXN1951,2026-12-25,Sara Ali,Smartphone,Electronics,5,500.00,2500.00,Cash,Completed
+TXN1343,2026-12-23,Hassan Sheikh,USB Drive,Storage,3,12.60,37.80,Mobile Wallet,Cancelled
+TXN1485,2026-12-23,Ali Butt,HDMI Adapter,Accessories,4,14.00,56.00,Cash,Cancelled
+TXN1887,2026-12-08,Adeel Ahmed,Printer,Office,3,150.00,450.00,Mobile Wallet,Pending
+TXN1097,2026-12-22,Hassan Javed,Smartphone,Electronics,2,500.00,1000.00,Card,Completed
+TXN1960,2026-12-20,Anaya Ali,Wireless Mouse,Accessories,3,25.00,75.00,Bank Transfer,Completed
+TXN1912,2026-12-03,Iqra Khan,Smartphone,Electronics,3,500.00,1500.00,Mobile Wallet,Completed
+TXN1867,2026-12-16,Rayan Malik,Webcam,Accessories,4,55.00,220.00,Mobile Wallet,Completed
+TXN1013,2026-12-21,Rayan Ahmed,Webcam,Accessories,5,52.25,261.25,Mobile Wallet,Completed
+TXN1607,2026-12-16,,Power Bank,Accessories,5,31.50,157.50,Cash,Pending
+TXN1195,2026-12-01,Maham Raza,Router,Networking,5,61.75,308.75,Bank Transfer,Completed
+TXN1868,2026-12-14,Ali Siddiqui,USB Cable,Accessories,4,5.00,20.00,Mobile Wallet,Cancelled
+TXN1226,2026-12-18,Ali Ahmed,Webcam,Accessories,4,52.25,209.00,Bank Transfer,Cancelled
+TXN1580,2026-12-01,Bilal Sheikh,Webcam,Accessories,4,52.25,209.00,Cash,Cancelled
+TXN1027,2026-12-06,Omar Javed,Webcam,Accessories,3,52.25,156.75,Mobile Wallet,Completed
+TXN1399,2026-12-23,Saad Hussain,USB Cable,Accessories,2,5.25,10.50,Cash,Completed
+TXN1798,2026-12-08,Ayesha Sheikh,Power Bank,Accessories,4,28.50,114.00,Bank Transfer,Completed
+TXN1433,2026-12-18,Fatima Siddiqui,Headphones,Accessories,3,35.00,105.00,Mobile Wallet,Cancelled
+TXN1393,2026-12-07,Fatima Sheikh,Laptop,Electronics,1,800.00,800.00,Mobile Wallet,Cancelled
+TXN1872,2026-12-20,Ali Ahmed,Power Bank,Accessories,1,30.00,30.00,Cash,Completed
+TXN1930,2026-12-22,Maham Sheikh,HDMI Adapter,Accessories,4,14.00,56.00,Cash,Completed
+TXN1349,2026-12-17,Iqra Malik,Power Bank,Accessories,3,30.00,90.00,Card,Pending
+TXN1685,2026-12-29,Laiba Farooq,Smartphone,Electronics,3,500.00,1500.00,Mobile Wallet,Completed
+TXN1495,2026-12-03,Umar Hussain,Router,Networking,2,65.00,130.00,Bank Transfer,Completed
+TXN1217,2026-12-14,Usman Javed,External SSD,Storage,4,abc,361.00,Bank Transfer,Pending
+TXN1839,2026-12-14,Ali Hussain,Headphones,Accessories,2,35.00,70.00,Cash,Completed
+TXN1678,2026-12-16,Adeel Ali,Headphones,Accessories,1,35.00,35.00,Mobile Wallet,Completed
+TXN1115,2026-12-13,Laiba Khan,External SSD,Storage,1,99.75,99.75,Cash,Completed
+TXN1305,2026-12-31,Hassan Khan,Tablet,Electronics,3,262.50,787.50,Bank Transfer,Completed
+TXN1843,2026-12-30,Maryam Hussain,HDMI Adapter,Accessories,2,14.00,28.00,Cash,Completed
+TXN1238,2026-12-18,Zoya Sheikh,Laptop Stand,Office,5,30.40,152.00,Card,Completed
+TXN1753,2026-12-26,Bilal Iqbal,Smartphone,Electronics,3,525.00,1575.00,Bank Transfer,Completed
+TXN1653,2026-12-08,Omar Javed,Microphone,Accessories,4,71.25,285.00,Cash,Cancelled
+TXN1600,2026-12-18,Umar Iqbal,Microphone,Accessories,2,75.00,150.00,Cash,Completed
+TXN1636,2026-12-19,Omar Farooq,Power Bank,Accessories,4,30.00,120.00,Mobile Wallet,Completed
+TXN1288,2026-12-28,Adeel Shah,Tablet,Electronics,2,250.00,500.00,Bank Transfer,Completed
+TXN1639,2026-12-22,Hamza Ahmed,Webcam,Accessories,2,55.00,110.00,Bank Transfer,Cancelled
+TXN1098,2026-12-12,,Microphone,Accessories,4,75.00,300.00,Card,Cancelled
+TXN1745,2026-12-14,Iqra Butt,Webcam,Accessories,2,55.00,110.00,  Bank Transfer  ,Completed
+TXN1818,2026-12-27,Adeel Ali,USB Cable,Accessories,2,5.25,10.50,Bank Transfer,Completed
+TXN1316,2026-12-11,Zoya Sheikh,External SSD,Storage,5,99.75,498.75,Mobile Wallet,Cancelled
+TXN1530,2026-12-18,Saad Hussain,Webcam,Accessories,1,55.00,55.00,Cash,Completed
+TXN1232,2026-12-25,Usman Butt,Desk Lamp,Office,5,29.40,147.00,Bank Transfer,Completed
+TXN1816,2026-12-24,Umar Siddiqui,Wireless Mouse,Accessories,3,25.00,75.00,Cash,Completed
+TXN1134,2026-12-19,Hira Shah,Desk Lamp,Office,3,29.40,88.20,Card,Pending
+TXN1822,2026-12-15,Laiba Ahmed,Power Bank,Accessories,4,30.00,120.00,Card,Completed
+TXN1208,2026-12-16,Zoya Khan,Router,Networking,2,65.00,130.00,Mobile Wallet,Cancelled
+TXN1643,2026-12-06,Ayesha Raza,Keyboard,Accessories,3,42.00,126.00,Card,Completed
+TXN1278,2026-12-29,Zain Sheikh,Tablet,Electronics,1,237.50,237.50,Card,Completed
+TXN1372,2026-12-17,Zoya Farooq,Keyboard,Accessories,5,40.00,200.00,Bank Transfer,Cancelled
+TXN1048,2026-12-03,Hamza Ahmed,Printer,Office,1,abc,157.50,Bank Transfer,Cancelled
+TXN1939,2026-12-04,Bilal Ahmed,Webcam,Accessories,3,55.00,165.00,Card,Completed
+TXN1741,2026-12-11,Maryam Butt,Router,Networking,3,65.00,195.00,Card,Completed
+TXN1267,2026-12-01,Omar Siddiqui,Power Bank,Accessories,5,-50.00,157.50,Mobile Wallet,Completed
+TXN1145,2026-12-06,Rayan Raza,External SSD,Storage,1,90.25,90.25,Mobile Wallet,Completed
+TXN1176,2026-12-16,Ahmed Akhtar,Microphone,Accessories,2,78.75,157.50,Cash,Completed
+TXN1891,2026-12-15,Fatima Siddiqui,HDMI Adapter,Accessories,4,14.00,56.00,Bank Transfer,Pending
+TXN1592,2026-12-01,Anaya Siddiqui,Webcam,Accessories,4,52.25,209.00,Card,Completed
+TXN1750,2026-12-24,Ali Siddiqui,Smartphone,Electronics,2,525.00,1050.00,Card,Completed
+TXN1173,2026-12-08,Ayesha Hussain,External SSD,Storage,5,99.75,498.75,Bank Transfer,Completed
+TXN1717,2026-02-30,Ahmed Ali,Desk Lamp,Office,5,28.00,140.00,Cash,Pending
+TXN1778,2026-12-19,Daniyal Iqbal,Microphone,Accessories,3,75.00,225.00,Bank Transfer,Cancelled
+TXN1419,2026-12-16,Saad Sheikh,Keyboard,Accessories,2,38.00,76.00,Bank Transfer,Completed
+TXN1101,2026-12-29,Adeel Butt,Laptop,Electronics,4,800.00,3200.00,Card,Pending
+TXN1503,2026-12-09,Iqra Shah,USB Cable,Accessories,1,5.00,5.00,Cash,Completed
+TXN1511,2026-12-24,Maryam Butt,Headphones,Accessories,4,36.75,147.00,Cash,Completed
+TXN1510,2026-12-13,Maham Siddiqui,Wireless Mouse,Accessories,1,25.00,25.00,Cash,Completed
+TXN1238,2026-12-18,Zoya Sheikh,Laptop Stand,Office,5,30.40,152.00,Card,Completed
+TXN1286,2026-12-16,Omar Ahmed,Desk Lamp,Office,3,28.00,84.00,Bank Transfer,Completed
+TXN1017,2026-12-21,Umar Malik,USB Drive,Storage,5,12.60,63.00,Bank Transfer,Pending
+TXN1698,2026-12-04,Rayan Sheikh,Microphone,Accessories,5,75.00,387.50,Mobile Wallet,Completed
+TXN1476,2026-12-05,Umar Raza,Laptop Stand,Office,1,33.60,33.60,Bank Transfer,Cancelled
+TXN1759,2026-12-17,Noor Akhtar,Router,Networking,5,65.00,325.00,Cash,Cancelled
+TXN1078,2026-12-21,  Ali Raza  ,Microphone,Accessories,4,75.00,300.00,Card,Completed
+TXN1129,2026-12-22,Daniyal Malik,Smartphone,Electronics,4,525.00,2100.00,Card,Completed
+TXN1788,2026-12-02,Ayesha Javed,Keyboard,Accessories,1,38.00,38.00,Mobile Wallet,Pending
+TXN1011,2026-12-24,Hassan Sheikh,Webcam,Accessories,2,57.75,115.50,Mobile Wallet,Completed
+TXN1623,2026-12-19,Anaya Javed,USB Drive,Storage,2,11.40,22.80,Mobile Wallet,Pending
+TXN1338,2026-12-07,Rayan Iqbal,Headphones,Accessories,3,36.75,110.25,Mobile Wallet,Completed
+TXN1158,2026-12-31,Hira Akhtar,Webcam,Accessories,3,52.25,156.75,Card,Completed
+TXN1255,2026-12-29,Laiba Malik,Smartphone,Electronics,1,500.00,500.00,Cash,Cancelled
+TXN1269,2026-12-14,Sara Shah,USB Cable,Accessories,4,5.25,21.00,Card,Cancelled
+TXN1884,2026-12-10,Maryam Farooq,Laptop Stand,Office,4,30.40,121.60,Bank Transfer,Pending
+TXN1366,2026-12-31,Iqra Javed,Laptop Stand,Office,3,32.00,96.00,Mobile Wallet,Cancelled
+TXN1498,2026-12-18,Umar Iqbal,USB Drive,Storage,5,12.00,60.00,Cash,Completed
+TXN1657,2026-12-22,Umar Shah,Headphones,Accessories,1,35.00,35.00,Card,Cancelled
+TXN1514,2026-12-06,Iqra Iqbal,Wireless Mouse,Accessories,5,25.00,125.00,Mobile Wallet,Cancelled
+TXN1241,2026-12-17,Laiba Shah,Printer,Office,4,150.00,600.00,Bank Transfer,Completed
+TXN1020,2026-12-28,Noor Shah,Router,Networking,2,65.00,130.00,Bank Transfer,Completed
+TXN1010,2026-12-18,  Bilal Ali  ,External SSD,Storage,1,95.00,95.00,Bank Transfer,Completed
+TXN1004,2026-12-05,Fatima Malik,Tablet,Electronics,4,262.50,1050.00,Mobile Wallet,Pending
+TXN1410,2026-12-28,Zoya Akhtar,Power Bank,Accessories,4,30.00,120.00,Card,Completed
+TXN1945,2026-12-12,Iqra Hussain,Power Bank,Accessories,3,28.50,85.50,Card,Cancelled
+TXN1182,2026-12-29,Daniyal Raza,Tablet,Electronics,2,250.00,500.00,Mobile Wallet,Pending
+TXN1710,2026-12-15,Omar Iqbal,Desk Lamp,Office,1,29.40,29.40,Mobile Wallet,Cancelled
+TXN1448,2026-12-08,Rayan Chaudhry,Printer,Office,2,157.50,315.00,Bank Transfer,Pending
+TXN1703,2026-12-13,Saad Siddiqui,Monitor,Electronics,5,180.00,900.00,Bank Transfer,Pending
+TXN1380,2026-12-12,Umar Sheikh,HDMI Adapter,Accessories,3,14.00,42.00,Bank Transfer,Pending
+TXN1722,2026-12-08,Hira Raza,USB Cable,Accessories,3,5.00,15.00,Card,Completed
+TXN1256,2026-12-19,Hira Javed,Smartphone,Electronics,2,475.00,950.00,Bank Transfer,Cancelled
+TXN1772,2026-12-24,Laiba Ali,Laptop,Electronics,5,840.00,4200.00,Cash,Pending
+TXN1458,2026-12-05,Umar Ahmed,Smartphone,Electronics,5,500.00,2500.00,Bank Transfer,Completed
+TXN1076,2026-12-19,Ayesha Raza,HDMI Adapter,Accessories,4,14.00,56.00,Bank Transfer,Cancelled
+TXN1185,2026-12-08,Daniyal Chaudhry,Power Bank,Accessories,3,31.50,94.50,Card,Completed
+TXN1181,2026-12-29,Iqra Sheikh,Printer,Office,4,150.00,600.00,Card,Completed
+TXN1459,2026-12-19,Hira Ahmed,Smartphone,Electronics,5,500.00,2500.00,Mobile Wallet,Cancelled
+TXN1800,2026-12-12,Zain Chaudhry,HDMI Adapter,Accessories,4,14.00,56.00,Mobile Wallet,Completed
+TXN1593,2026-12-08,Ahmed Ahmed,Laptop,Electronics,3,800.00,2400.00,Mobile Wallet,Completed
+TXN1229,2026-12-26,Maham Iqbal,Wireless Mouse,Accessories,3,25.00,75.00,Mobile Wallet,Completed
+TXN1374,2026-12-30,Laiba Ali,Headphones,Accessories,1,33.25,33.25,Mobile Wallet,Completed
+TXN1835,2026-12-12,Rayan Butt,Headphones,Accessories,5,35.00,175.00,Bank Transfer,Pending
+TXN1892,2026-12-28,Laiba Raza,Headphones,Accessories,1,35.00,35.00,Card,Cancelled
+TXN1694,2026-12-31,Maryam Sheikh,Headphones,Accessories,4,35.00,140.00,Cash,Completed
+TXN1131,2026-12-29,Hamza Khan,Microphone,Accessories,5,75.00,375.00,Mobile Wallet,Completed
+TXN1095,2026-12-09,Anaya Ahmed,Wireless Mouse,Accessories,2,25.00,50.00,Bank Transfer,Completed
+TXN1359,2026-12-25,Rayan Siddiqui,Wireless Mouse,Accessories,4,25.00,100.00,Mobile Wallet,Completed
+TXN1791,2026-12-02,Usman Malik,Keyboard,Accessories,2,40.00,80.00,  Bank Transfer  ,Pending
+TXN1272,2026-12-28,Ayesha Iqbal,Microphone,Accessories,1,75.00,75.00,Mobile Wallet,Cancelled
+TXN1482,2026-12-24,Hamza Khan,Printer,Office,3,150.00,450.00,Mobile Wallet,Pending
+TXN1810,2026-12-12,Maryam Hussain,Power Bank,Accessories,abc,28.50,85.50,Card,Completed
+TXN1581,2026-12-30,Hassan Siddiqui,Headphones,Accessories,5,35.00,175.00,Card,Completed
+TXN1477,2026-12-23,Laiba Hussain,HDMI Adapter,Accessories,4,14.70,58.80,Cash,Completed
+TXN1519,2026-12-22,Ayesha Javed,USB Cable,Accessories,2,5.00,10.00,Mobile Wallet,Completed
+TXN1014,2026-12-20,Hamza Malik,Laptop Stand,Office,abc,33.60,100.80,Bank Transfer,Cancelled
+TXN1629,2026-12-14,Anaya Akhtar,Laptop Stand,Office,1,32.00,52.00,Bank Transfer,Completed
+TXN1720,2026-12-21,Daniyal Sheikh,External SSD,Storage,5,95.00,487.50,Bank Transfer,Completed
+TXN1911,2026-12-04,Zoya Chaudhry,Desk Lamp,Office,5,28.00,140.00,Card,Cancelled
+TXN1389,2026-12-24,Noor Akhtar,Desk Lamp,Office,4,26.60,106.40,Bank Transfer,Cancelled
+TXN1164,2026-12-14,Hira Chaudhry,Smartphone,Electronics,4,525.00,2100.00,Bank Transfer,Completed
+TXN1963,2026-12-08,Maham Akhtar,HDMI Adapter,Accessories,4,14.00,56.00,Bank Transfer,Pending
+TXN1579,2026-12-07,Noor Javed,Keyboard,Accessories,3,38.00,114.00,Bank Transfer,Cancelled
+TXN1515,2026-12-18,Ali Ali,Wireless Mouse,Accessories,2,25.00,50.00,Mobile Wallet,Completed
+TXN1089,2026-12-31,Omar Ahmed,Tablet,Electronics,5,250.00,1250.00,Bank Transfer,Pending
+TXN1562,2026-12-13,Sara Ahmed,HDMI Adapter,Accessories,5,14.70,73.50,Bank Transfer,Cancelled
+TXN1444,2026-12-31,Noor Sheikh,Tablet,Electronics,3,250.00,750.00,  Bank Transfer  ,Pending
+TXN1558,2026-12-19,Umar Iqbal,Printer,Office,3,142.50,427.50,Bank Transfer,Pending
+TXN1451,2026-12-29,Sara Akhtar,Microphone,Accessories,1,75.00,75.00,Mobile Wallet,Completed
+TXN1771,2026-12-10,Adeel Butt,Keyboard,Accessories,4,40.00,160.00,Cash,Pending
+TXN1654,2026-12-25,Laiba Butt,Tablet,Electronics,5,250.00,1250.00,Mobile Wallet,Completed
+TXN1435,2026-12-25,Adeel Malik,Laptop,Electronics,2,840.00,1680.00,Cash,Completed
+TXN1250,2026-12-31,Ayesha Malik,Power Bank,Accessories,3,31.50,94.50,Bank Transfer,Pending
+TXN1620,2026-12-11,Ali Ahmed,Laptop,Electronics,4,800.00,3200.00,Mobile Wallet,Completed
+TXN1563,2026-12-17,Hira Sheikh,Headphones,Accessories,2,35.00,70.00,Mobile Wallet,Pending
+TXN1147,2026-12-26,Maham Malik,Webcam,Accessories,3,55.00,165.00,Mobile Wallet,Completed
+TXN1329,2026-12-31,Daniyal Sheikh,External SSD,Storage,3,95.00,285.00,Mobile Wallet,Pending
+TXN1881,2026-12-16,Anaya Butt,Power Bank,Accessories,3,31.50,94.50,Cash,Pending
+TXN1854,2026-12-22,Daniyal Ahmed,HDMI Adapter,Accessories,5,14.70,73.50,Mobile Wallet,Cancelled
+TXN1852,2026-12-14,Ahmed Butt,Headphones,Accessories,3,35.00,105.00,Bank Transfer,Completed
+TXN1711,2026-12-18,Sara Sheikh,Smartphone,Electronics,4,475.00,1900.00,Cash,Completed
+TXN1966,2026-12-27,Omar Hussain,Smartphone,Electronics,1,500.00,500.00,Mobile Wallet,Cancelled
+TXN1431,2026-12-06,Omar Malik,External SSD,Storage,3,95.00,285.00,Cash,Completed
+TXN1357,2026-12-19,Zain Ali,Webcam,Accessories,1,55.00,55.00,Card,Completed
+TXN1667,2026-12-23,Omar Sheikh,Monitor,Electronics,1,180.00,180.00,Cash,Cancelled
+TXN1220,2026-12-09,Daniyal Shah,USB Drive,Storage,3,11.40,34.20,Mobile Wallet,Cancelled
+TXN1793,2026-12-24,Noor Sheikh,External SSD,Storage,2,99.75,199.50,Cash,Completed
+TXN1472,2026-12-03,Fatima Chaudhry,Router,Networking,2,65.00,130.00,Cash,Completed
+TXN1188,2026-12-27,Iqra Akhtar,External SSD,Storage,3,90.25,270.75,Bank Transfer,Pending
+TXN1143,2026-12-09,Laiba Raza,Wireless Mouse,Accessories,4,25.00,100.00,Bank Transfer,Completed
+TXN1373,2026-12-30,Maryam Hussain,Printer,Office,3,142.50,427.50,Bank Transfer,Completed
+TXN1936,2026-12-18,Maham Siddiqui,Laptop,Electronics,5,800.00,4000.00,Cash,Completed
+TXN1141,2026-12-26,Iqra Hussain,Keyboard,Accessories,5,40.00,200.00,Cash,Pending
+TXN1655,2026-12-05,Hamza Javed,USB Drive,Storage,4,12.00,48.00,Bank Transfer,Cancelled
+TXN1814,2026-12-21,Omar Ali,Webcam,Accessories,3,55.00,165.00,Bank Transfer,Completed
+TXN1463,2026-12-30,Sara Akhtar,Power Bank,Accessories,2,30.00,60.00,Card,Cancelled
+TXN1841,2026-12-10,Anaya Shah,Keyboard,Accessories,2,42.00,84.00,Cash,Completed
+TXN1230,2026-12-20,Maham Ali,Smartphone,Electronics,3,525.00,1575.00,Card,Completed
+TXN1218,2026-12-07,Hamza Malik,Tablet,Electronics,4,237.50,950.00,Card,Cancelled
+TXN1521,2026-12-24,Hira Ahmed,Power Bank,Accessories,1,31.50,31.50,Cash,Cancelled
+TXN1763,2026-12-10,Sara Akhtar,Microphone,Accessories,2,75.00,150.00,Bank Transfer,Cancelled
+TXN1396,2026-12-01,Hira Shah,Wireless Mouse,Accessories,5,23.75,118.75,Card,Cancelled
+TXN1411,2026-12-14,Ahmed Khan,USB Cable,Accessories,1,5.00,5.00,Cash,Cancelled
+TXN1016,2026-12-15,,Keyboard,Accessories,1,40.00,40.00,Card,Completed
+TXN1105,2026-12-09,  Umar Khan  ,Wireless Mouse,Accessories,4,26.25,105.00,Card,Completed
+TXN1215,2026-12-13,Laiba Javed,Webcam,Accessories,1,57.75,57.75,Card,Pending
+TXN1334,2026-12-19,Ahmed Shah,Microphone,Accessories,5,78.75,393.75,Card,Completed
+TXN1505,2026-12-31,Ahmed Javed,Smartphone,Electronics,2,500.00,1000.00,Card,Cancelled
+TXN1168,2026-12-19,Maham Raza,Webcam,Accessories,2,52.25,104.50,Bank Transfer,Cancelled
+TXN1460,2026-12-17,Usman Iqbal,External SSD,Storage,4,90.25,361.00,Card,Completed
+TXN1873,2026-12-14,Daniyal Raza,Laptop Stand,Office,5,32.00,160.00,Cash,Pending
+TXN1533,2026-12-03,Anaya Akhtar,External SSD,Storage,4,95.00,380.00,Card,Pending
+TXN1339,2026-12-24,Hira Raza,USB Cable,Accessories,4,5.00,20.00,Cash,Cancelled
+TXN1756,2026-12-16,Rayan Hussain,Router,Networking,3,61.75,185.25,Mobile Wallet,Cancelled
+TXN1917,2026-12-30,Rayan Akhtar,Tablet,Electronics,3,262.50,787.50,Cash,Completed
+TXN1974,2026-12-01,Omar Farooq,Desk Lamp,Office,1,28.00,28.00,Cash,Cancelled
+TXN1734,2026-12-10,Rayan Sheikh,Webcam,Accessories,5,52.25,261.25,Cash,Cancelled
+TXN1869,2026-12-02,Laiba Siddiqui,Monitor,Electronics,1,171.00,171.00,Card,Cancelled
+TXN1504,2026-12-05,Ali Chaudhry,USB Cable,Accessories,3,0,15.00,Cash,Completed
+TXN1883,2026-12-27,Saad Butt,Keyboard,Accessories,5,40.00,200.00,Cash,Pending
+TXN1493,2026-12-21,Maham Chaudhry,Keyboard,Accessories,2,42.00,84.00,Cash,Completed
+TXN1677,2026-12-15,Ali Siddiqui,External SSD,Storage,2,95.00,190.00,Card,Completed
+TXN1142,2026-12-11,Maryam Ahmed,Webcam,Accessories,2,55.00,117.00,Mobile Wallet,Completed
+TXN1274,2026-12-22,Maryam Siddiqui,Power Bank,Accessories,4,31.50,126.00,Bank Transfer,Completed
+TXN1457,2026-12-09,Zain Iqbal,Laptop,Electronics,2,800.00,1600.00,Card,Completed
+TXN1675,2026-12-12,Omar Farooq,Wireless Mouse,Accessories,2,26.25,52.50,Card,Completed
+TXN1962,2026-02-30,Ali Sheikh,USB Drive,Storage,4,12.00,48.00,Mobile Wallet,Completed
+TXN1214,2026-12-18,Noor Farooq,Wireless Mouse,Accessories,1,25.00,25.00,Cash,Completed
+TXN1894,2026-12-12,,Webcam,Accessories,2,57.75,115.50,Bank Transfer,Cancelled
+TXN1237,2026-12-22,Adeel Farooq,Microphone,Accessories,5,75.00,375.00,Mobile Wallet,Completed
+TXN1083,2026-12-04,Hamza Malik,USB Cable,Accessories,3,5.00,15.00,Card,Completed
+TXN1172,2026-12-29,Laiba Siddiqui,External SSD,Storage,4,99.75,399.00,Card,Cancelled
+TXN1438,2026-12-24,Sara Chaudhry,Router,Networking,5,61.75,308.75,Bank Transfer,Completed
+TXN1264,2026-12-12,Hassan Shah,Monitor,Electronics,2,171.00,342.00,Cash,Completed
+TXN1418,2026-12-29,Hira Ahmed,Laptop Stand,Office,1,32.00,32.00,Mobile Wallet,Cancelled
+TXN1840,2026-12-24,Zoya Butt,Laptop Stand,Office,4,30.40,121.60,Mobile Wallet,Completed
+TXN1893,2026-12-05,Hamza Ali,Webcam,Accessories,4,57.75,231.00,Bank Transfer,Pending
+TXN1193,2026-12-13,Maham Ali,Printer,Office,3,142.50,427.50,Card,Pending
+TXN1194,2026-12-15,Usman Butt,Laptop,Electronics,1,800.00,800.00,Cash,Cancelled
+TXN1905,2026-12-11,Hassan Khan,Desk Lamp,Office,2,28.00,56.00,Mobile Wallet,Pending
+TXN1110,2026-12-14,Hira Malik,Headphones,Accessories,3,33.25,99.75,Bank Transfer,Completed
+TXN1030,2026-12-11,Bilal Hussain,Power Bank,Accessories,1,31.50,31.50,Mobile Wallet,Cancelled
+TXN1365,2026-12-21,Noor Javed,Wireless Mouse,Accessories,3,26.25,78.75,Cash,Completed
+TXN1216,2026-12-30,Ahmed Shah,Power Bank,Accessories,2,30.00,60.00,Card,Completed
+TXN1108,2026-12-05,Noor Akhtar,Microphone,Accessories,2,75.00,150.00,Card,Completed
+TXN1268,2026-12-05,Ayesha Ali,Microphone,Accessories,2,78.75,157.50,Bank Transfer,Completed
+TXN1768,2026-12-10,Iqra Khan,Monitor,Electronics,4,180.00,720.00,Cash,Completed
+TXN1561,2026-12-26,Maryam Chaudhry,External SSD,Storage,1,99.75,99.75,Mobile Wallet,Completed
+TXN1426,2026-12-15,Sara Siddiqui,Power Bank,Accessories,3,31.50,94.50,Cash,Pending
+TXN1445,2026-12-21,Hassan Raza,Monitor,Electronics,1,180.00,180.00,Bank Transfer,Pending
+TXN1031,2026-12-17,Noor Farooq,Smartphone,Electronics,5,500.00,2500.00,Bank Transfer,Completed
+TXN1228,2026-12-05,Bilal Javed,Router,Networking,3,65.00,195.00,Bank Transfer,Pending
+TXN1513,2026-12-25,Saad Malik,USB Cable,Accessories,2,5.00,10.00,Bank Transfer,Completed
+TXN1008,2026-12-06,Sara Javed,Microphone,Accessories,4,75.00,300.00,Cash,Completed
+TXN1191,2026-12-31,Maham Farooq,Laptop,Electronics,2,840.00,1680.00,Card,Completed
+TXN1446,2026-12-21,Ali Butt,Tablet,Electronics,5,250.00,1250.00,Bank Transfer,Cancelled
+TXN1829,2026-12-01,Maryam Malik,Microphone,Accessories,5,78.75,393.75,Mobile Wallet,Completed
+TXN1094,2026-12-21,Hassan Chaudhry,HDMI Adapter,Accessories,3,14.00,42.00,Mobile Wallet,Completed
+TXN1180,2026-12-03,Hassan Hussain,Keyboard,Accessories,2,38.00,76.00,Cash,Completed
+TXN1146,2026-12-27,Iqra Ali,Webcam,Accessories,5,55.00,275.00,Cash,Completed
+TXN1652,2026-12-03,Hassan Farooq,Laptop,Electronics,3,800.00,2400.00,Bank Transfer,Completed
+TXN1170,2026-12-05,Rayan Akhtar,HDMI Adapter,Accessories,4,14.70,58.80,Card,Cancelled
+TXN1946,2026-12-24,Saad Akhtar,Headphones,Accessories,5,33.25,166.25,Cash,Cancelled
+TXN1699,2026-12-20,Umar Akhtar,Printer,Office,5,142.50,712.50,Bank Transfer,  Completed  
+TXN1548,2026-12-23,Sara Hussain,Keyboard,Accessories,4,42.00,168.00,Cash,Pending
+TXN1429,2026-12-03,Laiba Butt,Wireless Mouse,Accessories,2,25.00,50.00,Cash,Completed
+TXN1597,2026-12-09,Hira Siddiqui,Laptop,Electronics,2,760.00,1520.00,Card,Cancelled
+TXN1382,2026-12-22,Saad Shah,Printer,Office,2,157.50,315.00,Mobile Wallet,Completed
+TXN1454,2026-12-29,Fatima Javed,Router,Networking,2,61.75,123.50,Card,Cancelled
+TXN1537,2026-12-01,Laiba Butt,External SSD,Storage,1,95.00,95.00,Card,Completed
+TXN1801,2026-12-08,Sara Javed,Tablet,Electronics,2,262.50,525.00,Card,Completed
+TXN1762,2026-12-17,Daniyal Farooq,Desk Lamp,Office,3,28.00,84.00,Cash,Cancelled
+TXN1414,2026-12-29,Laiba Iqbal,Desk Lamp,Office,1,29.40,29.40,Cash,Completed
+TXN1262,2026-12-13,Hassan Hussain,Monitor,Electronics,5,180.00,900.00,Bank Transfer,Completed
+TXN1578,2026-12-13,Ahmed Sheikh,HDMI Adapter,Accessories,5,14.00,70.00,Cash,Pending
+TXN1833,2026-12-31,Omar Raza,Keyboard,Accessories,5,38.00,190.00,Card,Completed
+TXN1254,2026-12-04,Sara Akhtar,USB Drive,Storage,4,12.00,48.00,Card,Completed
+TXN1222,2026-12-05,Rayan Siddiqui,USB Drive,Storage,5,12.00,60.00,Cash,Completed
+TXN1749,2026-12-29,Rayan Javed,Router,Networking,2,61.75,123.50,Mobile Wallet,Completed
+TXN1018,2026-12-13,Zoya Butt,Printer,Office,2,150.00,300.00,Cash,Pending
+TXN1978,2026-12-19,Anaya Javed,Router,Networking,5,68.25,341.25,Cash,Completed
+TXN1003,2026-12-18,Maham Siddiqui,Tablet,Electronics,1,250.00,250.00,Mobile Wallet,Pending
+TXN1047,2026-12-22,Fatima Raza,USB Cable,Accessories,2,5.00,10.00,Bank Transfer,Completed
+TXN1138,2026-12-23,Zain Raza,Laptop,Electronics,5,800.00,4000.00,Bank Transfer,Completed
+TXN1436,2026-12-23,Rayan Ahmed,HDMI Adapter,Accessories,3,13.30,39.90,Cash,Completed
+TXN1429,2026-12-03,Laiba Butt,Wireless Mouse,Accessories,2,25.00,50.00,Cash,Completed
+TXN1361,2026-12-03,Ahmed Khan,Microphone,Accessories,1,71.25,71.25,Card,Cancelled
+TXN1947,2026-12-22,Anaya Raza,Power Bank,Accessories,3,30.00,90.00,Cash,Completed
+TXN1341,2026-12-22,Adeel Farooq,Smartphone,Electronics,4,500.00,2000.00,Bank Transfer,Completed
+TXN1471,2026-12-11,Bilal Siddiqui,External SSD,Storage,3,95.00,285.00,Cash,Completed
+TXN1104,2026-12-20,Omar Akhtar,Laptop,Electronics,3,800.00,2400.00,Bank Transfer,Completed
+TXN1487,2026-12-31,Hira Butt,Webcam,Accessories,2,52.25,104.50,Mobile Wallet,Pending
+TXN1564,2026-12-19,Sara Ahmed,HDMI Adapter,Accessories,2,14.00,28.00,Cash,Completed
+TXN1077,2026-12-18,Zoya Butt,Laptop,Electronics,2,800.00,1600.00,Cash,Cancelled
+TXN1150,2026-12-29,Maham Chaudhry,,Electronics,3,171.00,513.00,Cash,Completed
+TXN1358,2026-12-20,Ayesha Malik,Webcam,Accessories,3,55.00,165.00,Bank Transfer,Cancelled
+TXN1225,2026-12-10,Adeel Hussain,Keyboard,Accessories,1,40.00,40.00,Mobile Wallet,Completed
+TXN1525,2026-12-07,Zoya Sheikh,Monitor,Electronics,2,180.00,360.00,Mobile Wallet,Cancelled
+TXN1531,2026-12-27,Hassan Chaudhry,Webcam,Accessories,3,55.00,165.00,Cash,Completed
+TXN1856,2026-12-19,Iqra Malik,Headphones,Accessories,1,35.00,35.00,Cash,Pending
+TXN1954,2026-12-07,Ahmed Javed,,Electronics,3,250.00,750.00,Bank Transfer,Completed
+TXN1656,2026-12-28,Fatima Javed,Smartphone,Electronics,4,500.00,2000.00,Cash,  Pending  
+TXN1523,2026-12-26,Maham Akhtar,Smartphone,Electronics,1,525.00,525.00,Mobile Wallet,Completed
+TXN1067,2026-12-02,Ayesha Butt,Desk Lamp,Office,2,28.00,56.00,Card,Pending
+TXN1285,2026-12-24,Anaya Javed,USB Cable,Accessories,2,4.75,9.50,Cash,Cancelled
+TXN1674,2026-12-24,Maham Javed,Tablet,Electronics,4,250.00,1000.00,Bank Transfer,Cancelled
+TXN1728,2026-12-28,Adeel Akhtar,Printer,Office,1,142.50,142.50,Mobile Wallet,Completed
+TXN1467,2026-12-11,Adeel Raza,Smartphone,Electronics,2,500.00,1000.00,Bank Transfer,Completed
+TXN1154,2026-12-06,Hira Chaudhry,Printer,Office,3,142.50,427.50,Cash,Completed
+TXN1332,2026-12-07,Hamza Siddiqui,Wireless Mouse,Accessories,2,26.25,52.50,Cash,Completed
+TXN1967,2026-12-19,Rayan Farooq,Smartphone,Electronics,3,525.00,1575.00,Cash,Cancelled
+TXN1133,2026-12-28,Umar Sheikh,USB Cable,Accessories,2,5.00,10.00,Cash,Completed
+TXN1556,2026-12-03,Iqra Sheikh,USB Cable,Accessories,2,4.75,9.50,Card,Completed
+TXN1367,2026-12-11,Hira Khan,Tablet,Electronics,1,250.00,250.00,Mobile Wallet,Completed
+TXN1738,2026-12-04,Sara Shah,USB Cable,Accessories,4,5.00,20.00,Card,Completed
+TXN1356,2026-12-07,Ayesha Ahmed,Monitor,Electronics,4,189.00,756.00,Card,Completed
+TXN1475,2026-12-17,Ahmed Butt,Webcam,Accessories,5,55.00,275.00,Cash,Completed
+TXN1086,2026-12-02,Saad Hussain,Laptop,Electronics,2,840.00,1680.00,Card,Completed
+TXN1346,2026-12-01,Rayan Farooq,Desk Lamp,Office,3,29.40,88.20,Bank Transfer,Completed
+TXN1050,2026-12-18,Hamza Raza,Laptop,Electronics,4,800.00,3200.00,Card,Completed
+TXN1773,2026-12-10,Zoya Ahmed,Power Bank,Accessories,5,30.00,150.00,Cash,Completed
+TXN1023,2026-12-30,Ahmed Javed,Keyboard,Accessories,1,40.00,40.00,Bank Transfer,Completed
+TXN1428,2026-12-04,Bilal Butt,External SSD,Storage,5,95.00,475.00,Cash,Completed
+TXN1733,2026-12-01,Ahmed Ahmed,HDMI Adapter,Accessories,1,14.00,14.00,Cash,Completed
+TXN1648,2026-12-03,Hira Ahmed,USB Cable,Accessories,1,5.00,5.00,Bank Transfer,Completed
+TXN1937,2026-12-09,Maryam Farooq,Tablet,Electronics,5,250.00,1250.00,Bank Transfer,Completed
+TXN1783,2026-12-14,Hira Malik,Keyboard,Accessories,3,42.00,126.00,Card,Completed
+TXN1212,2026-12-16,Ali Farooq,USB Drive,Storage,2,11.40,22.80,Cash,Completed
+TXN1033,2026-12-24,Noor Hussain,Headphones,Accessories,4,33.25,133.00,Mobile Wallet,Completed
+TXN1637,2026-12-22,Anaya Siddiqui,Keyboard,Accessories,1,38.00,38.00,Cash,Cancelled
+TXN1880,2026-12-04,Usman Ahmed,HDMI Adapter,Accessories,2,14.00,28.00,Cash,Completed
+TXN1619,2026-12-31,Hamza Ali,Smartphone,Electronics,2,500.00,1000.00,Cash,Completed
+TXN1742,2026-12-18,Usman Iqbal,Monitor,Electronics,2,189.00,378.00,Bank Transfer,Completed
+TXN1187,2026-12-15,Adeel Akhtar,Wireless Mouse,Accessories,2,23.75,47.50,Bank Transfer,Completed
+TXN1673,2026-12-05,Daniyal Siddiqui,Smartphone,Electronics,5,500.00,2500.00,Mobile Wallet,Completed
+TXN1517,2026-12-27,Maham Siddiqui,External SSD,Storage,abc,90.25,90.25,Mobile Wallet,Completed
+TXN1280,2026-12-25,Ali Sheikh,Printer,Office,4,150.00,600.00,Card,Completed
+TXN1508,2026-12-24,Usman Javed,HDMI Adapter,Accessories,1,14.70,14.70,Card,Completed
+TXN1925,2026-12-11,Ali Sheikh,Power Bank,Accessories,4,30.00,120.00,Mobile Wallet,Completed
+TXN1416,2026-12-20,Fatima Chaudhry,USB Cable,Accessories,5,5.25,26.25,Bank Transfer,Pending
+TXN1584,2026-12-08,Ayesha Shah,HDMI Adapter,Accessories,2,14.70,29.40,Bank Transfer,Cancelled
+TXN1848,2026-12-31,Ali Iqbal,HDMI Adapter,Accessories,3,13.30,39.90,Card,Completed
+TXN1790,2026-12-19,Hamza Iqbal,Headphones,Accessories,5,33.25,166.25,Bank Transfer,Cancelled
+TXN1586,2026-12-28,Noor Raza,Microphone,Accessories,4,71.25,285.00,Card,Cancelled
+TXN1227,2026-12-03,Laiba Hussain,Headphones,Accessories,4,35.00,140.00,Mobile Wallet,Pending
+TXN1348,2026-12-17,Usman Raza,Microphone,Accessories,1,78.75,78.75,Cash,Completed
+TXN1353,2026-12-20,Usman Shah,Microphone,Accessories,3,75.00,225.00,Card,Completed
+TXN1632,2026-12-27,Maham Hussain,Microphone,Accessories,2,71.25,142.50,Card,Pending
+TXN1732,2026-12-01,Zoya Ali,Webcam,Accessories,3,55.00,165.00,Mobile Wallet,Cancelled
+TXN1449,2026-12-21,Bilal Hussain,Power Bank,Accessories,2,28.50,57.00,Mobile Wallet,Completed
+TXN1397,2026-12-31,Ahmed Akhtar,Microphone,Accessories,4,78.75,315.00,Mobile Wallet,Cancelled
+TXN1151,2026-12-07,Maham Raza,Laptop Stand,Office,3,32.00,96.00,Card,Completed
+TXN1368,2026-12-16,Usman Butt,HDMI Adapter,Accessories,1,14.70,14.70,Mobile Wallet,Cancelled
+TXN1344,2026-12-24,Usman Ahmed,Monitor,Electronics,3,189.00,567.00,Bank Transfer,Cancelled
+TXN1795,2026-12-07,Omar Javed,Tablet,Electronics,4,237.50,950.00,Mobile Wallet,Completed
+TXN1735,2026-12-04,Saad Butt,Laptop Stand,Office,3,32.00,96.00,Cash,Completed
+TXN1001,2026-12-31,Ayesha Farooq,Headphones,Accessories,2,35.00,70.00,Bank Transfer,Completed
+TXN1413,2026-12-15,Iqra Shah,Power Bank,Accessories,2,28.50,57.00,Mobile Wallet,Cancelled
+TXN1552,2026-12-08,Adeel Sheikh,USB Cable,Accessories,2,4.75,9.50,Bank Transfer,Pending
+TXN1388,2026-12-20,Rayan Chaudhry,Router,Networking,3,61.75,197.75,Card,Completed
+TXN1877,2026-12-23,Iqra Shah,Laptop,Electronics,3,800.00,2400.00,Cash,Completed
+TXN1069,2026-12-15,Saad Shah,USB Drive,Storage,3,12.00,36.00,Bank Transfer,Pending
+TXN1972,2026-12-17,Maryam Sheikh,Webcam,Accessories,2,55.00,110.00,Mobile Wallet,Pending
+TXN1767,2026-12-04,Laiba Siddiqui,Power Bank,Accessories,5,30.00,150.00,Cash,Completed
+TXN1117,2026-12-18,Omar Sheikh,Router,Networking,3,68.25,204.75,Bank Transfer,Completed
+TXN1258,2026-12-24,Maryam Chaudhry,HDMI Adapter,Accessories,4,14.70,58.80,Bank Transfer,Cancelled
+TXN1019,2026-12-08,Ali Ali,USB Cable,Accessories,5,5.00,25.00,Card,Completed
+TXN1708,2026-12-28,Anaya Khan,Microphone,Accessories,3,75.00,225.00,Mobile Wallet,Pending
+TXN1063,2026-12-19,Hira Akhtar,Desk Lamp,Office,3,29.40,88.20,Card,Completed
+TXN1866,2026-12-04,Daniyal Chaudhry,Tablet,Electronics,4,262.50,1050.00,Bank Transfer,Cancelled
+TXN1122,2026-12-14,Maryam Farooq,Webcam,Accessories,5,55.00,275.00,Cash,Completed
+TXN1687,2026-12-31,Laiba Akhtar,Monitor,Electronics,2,0,360.00,Bank Transfer,Pending
+TXN1904,2026-12-02,Ali Sheikh,Microphone,Accessories,4,75.00,300.00,Cash,Completed
+TXN1826,2026-12-18,Hira Sheikh,Smartphone,Electronics,3,475.00,1425.00,Bank Transfer,Completed
+TXN1692,2026-12-09,Maryam Ali,Laptop Stand,Office,3,32.00,96.00,Mobile Wallet,Completed
+TXN1878,2026-12-18,Maham Siddiqui,Desk Lamp,Office,4,28.00,112.00,Mobile Wallet,Cancelled
+TXN1405,2026-12-29,Hira Raza,Laptop,Electronics,5,800.00,4000.00,Bank Transfer,Cancelled
+TXN1273,2026-12-24,Maham Raza,Monitor,Electronics,3,171.00,513.00,Cash,Completed
+TXN1126,2026-12-29,Maham Farooq,Headphones,Accessories,2,35.00,70.00,Bank Transfer,Completed
+TXN1950,2026-12-22,Zain Javed,USB Cable,Accessories,2,5.00,10.00,Card,Completed
+TXN1461,2026-12-26,Fatima Butt,HDMI Adapter,Accessories,5,14.00,70.00,Card,Cancelled
+TXN1712,2026-12-14,Laiba Iqbal,External SSD,  Storage  ,5,95.00,475.00,Cash,Completed
+TXN1755,2026-12-16,Anaya Raza,Monitor,Electronics,3,180.00,540.00,Cash,Cancelled
+TXN1702,2026-12-05,Maham Ahmed,Router,Networking,2,68.25,136.50,Bank Transfer,Completed
+TXN1239,2026-12-12,Hamza Ahmed,Wireless Mouse,Accessories,3,25.00,75.00,Cash,Pending
+TXN1534,2026-12-15,Fatima Ahmed,Microphone,Accessories,5,75.00,375.00,Cash,Completed
+TXN1518,2026-12-03,Zoya Hussain,Router,Networking,1,68.25,68.25,Cash,Pending
+TXN1618,2026-12-25,Daniyal Sheikh,Microphone,Accessories,4,75.00,300.00,Cash,Cancelled
+TXN1555,2026-12-26,Hamza Hussain,Keyboard,Accessories,3,40.00,120.00,Bank Transfer,Completed
+TXN1665,2026-12-21,Rayan Raza,Power Bank,Accessories,5,31.50,157.50,Bank Transfer,Completed
+TXN1468,2026-12-05,Rayan Siddiqui,USB Drive,Storage,1,12.60,12.60,Card,Cancelled
+TXN1253,2026-12-19,Ahmed Ahmed,Webcam,Accessories,1,57.75,57.75,Cash,Completed
+TXN1696,2026-12-08,Fatima Malik,Keyboard,Accessories,2,42.00,84.00,Cash,Completed
+TXN1554,2026-12-16,Zain Hussain,Microphone,Accessories,2,75.00,150.00,Mobile Wallet,Completed
+TXN1043,2026-12-27,Adeel Ali,External SSD,Storage,4,90.25,361.00,Cash,Pending
+TXN1054,2026-12-07,Saad Khan,Keyboard,Accessories,3,40.00,120.00,Cash,Completed
+TXN1532,2026-12-10,Bilal Malik,Printer,Office,2,157.50,315.00,Cash,Cancelled
+TXN1744,2026-12-10,Iqra Ahmed,Webcam,Accessories,3,55.00,165.00,Card,Completed
+TXN1034,2026-12-30,Umar Malik,Keyboard,Accessories,1,40.00,40.00,Mobile Wallet,Completed
+TXN1394,2026-12-15,Ali Iqbal,Microphone,Accessories,2,75.00,150.00,Bank Transfer,Completed
+TXN1831,2026-12-11,Umar Javed,USB Drive,Storage,4,12.00,48.00,Card,Completed
+TXN1929,2026-12-03,Adeel Chaudhry,USB Cable,Accessories,5,5.00,25.00,Bank Transfer,Completed
+TXN1918,2026-12-31,Maryam Iqbal,Laptop Stand,Office,3,32.00,96.00,Bank Transfer,Completed
+TXN1281,2026-12-13,Laiba Ahmed,Laptop Stand,Office,5,30.40,152.00,Bank Transfer,Completed
+TXN1897,2026-12-23,Omar Ahmed,Printer,Office,4,150.00,607.00,Cash,Completed
+TXN1481,2026-12-29,Hassan Ahmed,Monitor,Electronics,1,189.00,189.00,Card,Pending
+TXN1420,2026-12-10,Zain Sheikh,Printer,Office,1,150.00,150.00,Card,Completed
+TXN1404,2026-12-14,Sara Khan,Wireless Mouse,Accessories,1,26.25,26.25,Cash,Completed
+TXN1266,2026-12-15,Maryam Farooq,Wireless Mouse,Accessories,3,25.00,75.00,Bank Transfer,Pending
+TXN1364,2026-12-22,Maham Raza,Monitor,Electronics,4,180.00,720.00,Cash,Completed
+TXN1312,2026-12-25,Anaya Siddiqui,Wireless Mouse,Accessories,2,25.00,57.00,Mobile Wallet,Completed
+TXN1149,2026-12-24,Hamza Butt,Power Bank,Accessories,2,30.00,60.00,Card,Completed
+TXN1608,2026-12-20,Hamza Shah,USB Cable,Accessories,2,5.00,10.00,Cash,Completed
+TXN1785,2026-12-22,Noor Ahmed,Desk Lamp,Office,2,28.00,56.00,Mobile Wallet,Completed
+TXN1289,2026-12-12,Laiba Iqbal,Laptop,Electronics,3,800.00,2400.00,Bank Transfer,Cancelled
+TXN1084,2026-12-02,Ahmed Hussain,Monitor,Electronics,5,189.00,945.00,Cash,Completed
+TXN1681,2026-12-18,Laiba Malik,Headphones,Accessories,1,33.25,33.25,Cash,Cancelled
+TXN1246,2026-12-22,Sara Butt,Smartphone,Electronics,2,525.00,1050.00,Cash,Pending
+TXN1754,2026-12-09,Bilal Hussain,Laptop Stand,Office,5,33.60,168.00,Cash,Cancelled
+TXN1171,2026-12-15,Hassan Javed,USB Drive,Storage,1,12.60,12.60,Bank Transfer,Completed
+TXN1765,2026-12-28,Daniyal Akhtar,Smartphone,Electronics,1,500.00,500.00,Mobile Wallet,Pending
+TXN1547,2026-12-14,Laiba Sheikh,Keyboard,Accessories,3,40.00,120.00,Cash,Cancelled
+TXN1021,2026-12-04,Daniyal Siddiqui,External SSD,Storage,1,95.00,95.00,Bank Transfer,Completed
+TXN1617,2026-12-15,Usman Iqbal,Headphones,Accessories,3,36.75,110.25,Bank Transfer,Completed
+TXN1355,2026-12-01,Usman Farooq,Keyboard,Accessories,3,40.00,120.00,Mobile Wallet,Pending
+TXN1291,2026-12-21,Zoya Iqbal,Webcam,Accessories,3,57.75,173.25,Card,Completed
+TXN1682,2026-12-25,Hamza Raza,Printer,Office,1,150.00,150.00,Card,Completed
+TXN1292,2026-12-29,Iqra Sheikh,HDMI Adapter,Accessories,3,14.00,42.00,Card,Completed
+TXN1135,2026-12-17,Maham Javed,Desk Lamp,Office,4,29.40,117.60,Cash,Completed
+TXN1600,2026-12-18,Umar Iqbal,Microphone,Accessories,2,75.00,150.00,Cash,Completed
+TXN1965,2026-12-15,Laiba Chaudhry,Smartphone,Electronics,5,475.00,2375.00,Mobile Wallet,Completed
+TXN1605,2026-12-22,Fatima Hussain,Printer,Office,4,150.00,600.00,Bank Transfer,Cancelled
+TXN1961,2026-12-23,Maryam Shah,Laptop,Electronics,2,800.00,1600.00,Cash,Completed
+TXN1201,2026-12-22,Maham Malik,Power Bank,Accessories,5,30.00,150.00,Card,Cancelled
+TXN1422,2026-12-28,Ali Shah,Monitor,Electronics,5,189.00,945.00,Card,Completed
+TXN1899,2026-12-12,Ali Chaudhry,USB Cable,Accessories,4,4.75,19.00,Mobile Wallet,Completed
+TXN1300,2026-12-07,Ahmed Siddiqui,Webcam,Accessories,1,52.25,52.25,Cash,Cancelled
+TXN1582,2026-12-29,Anaya Ali,Wireless Mouse,Accessories,3,23.75,71.25,Bank Transfer,Completed
+TXN1311,2026-12-26,Omar Iqbal,External SSD,Storage,4,95.00,380.00,Mobile Wallet,Completed
+TXN1730,2026-12-20,Sara Siddiqui,Router,Networking,1,68.25,68.25,Cash,Completed
+TXN1646,2026-12-16,Usman Hussain,Laptop,Electronics,4,840.00,3360.00,Card,Completed
+TXN1184,2026-12-17,Ali Sheikh,Laptop Stand,Office,5,32.00,160.00,Card,Cancelled
+TXN1053,2026-12-13,Rayan Sheikh,USB Cable,Accessories,1,5.00,5.00,Cash,Pending
+TXN1318,2026-12-18,Hamza Iqbal,Laptop Stand,Office,1,30.40,30.40,Cash,Completed
+TXN1494,2026-12-04,Umar Hussain,Headphones,Accessories,1,35.00,35.00,Card,Completed
+TXN1919,2026-12-28,Usman Hussain,  USB Cable  ,Accessories,3,5.25,15.75,Cash,Completed
+TXN1306,2026-12-29,Saad Javed,Router,Networking,3,68.25,204.75,Mobile Wallet,Pending
+TXN1156,2026-12-30,Zain Farooq,External SSD,Storage,3,90.25,270.75,Card,Completed
+TXN1870,2026-12-07,Rayan Javed,Tablet,Electronics,3,250.00,750.00,Mobile Wallet,Completed
+TXN1915,2026-12-08,Bilal Akhtar,Keyboard,Accessories,3,40.00,120.00,Mobile Wallet,Completed
+TXN1480,2026-12-11,Ali Ali,Tablet,Electronics,4,262.50,1050.00,Cash,Completed
+TXN1512,2026-12-24,Hassan Sheikh,Laptop,Electronics,4,840.00,3360.00,Card,Completed
+TXN1506,2026-12-19,Zoya Butt,Power Bank,Accessories,2,30.00,60.00,Mobile Wallet,Completed
+TXN1624,2026-12-09,Anaya Malik,Power Bank,Accessories,1,28.50,28.50,Card,Completed
+TXN1128,2026-12-14,Anaya Hussain,Wireless Mouse,Accessories,2,25.00,50.00,Mobile Wallet,Completed
+TXN1539,2026-12-05,Zoya Sheikh,Monitor,Electronics,5,189.00,945.00,Card,Completed
+TXN1714,2026-12-08,Umar Iqbal,USB Cable,Accessories,5,5.00,25.00,Card,Completed
+TXN1526,2026-12-22,Omar Raza,Smartphone,Electronics,5,500.00,2500.00,Mobile Wallet,Cancelled
+TXN1207,2026-12-13,Anaya Raza,Printer,Office,3,142.50,427.50,Cash,Completed
+TXN1888,2026-12-03,Iqra Chaudhry,Laptop,  Electronics  ,5,840.00,4200.00,Cash,Completed
+TXN1914,2026-12-13,Usman Siddiqui,Smartphone,Electronics,1,475.00,475.00,Cash,Pending
+TXN1661,2026-12-28,,USB Cable,Accessories,1,5.00,5.00,Bank Transfer,Cancelled
+TXN1425,2026-12-05,Omar Siddiqui,Webcam,Accessories,5,55.00,275.00,Cash,Completed
+TXN1766,2026-12-27,Laiba Khan,Power Bank,Accessories,5,30.00,150.00,Mobile Wallet,Pending
+TXN1163,2026-12-04,Zain Siddiqui,Power Bank,Accessories,1,30.00,30.00,Cash,Completed
+TXN1726,2026-12-19,Ahmed Ahmed,Tablet,Electronics,1,250.00,250.00,Card,Completed
+TXN1219,2026-12-21,Saad Hussain,Power Bank,Accessories,1,31.50,31.50,Cash,Completed
+TXN1497,2026-12-15,Omar Ali,Monitor,Electronics,1,171.00,171.00,Card,Cancelled
+TXN1786,2026-12-17,Noor Sheikh,Webcam,Accessories,1,55.00,55.00,Card,Completed
+TXN1808,2026-12-27,Hassan Farooq,Printer,Office,3,150.00,470.00,Bank Transfer,Completed
+TXN1676,2026-12-29,Umar Hussain,HDMI Adapter,Accessories,3,14.00,42.00,Card,Completed
+TXN1781,2026-12-06,Daniyal Javed,Laptop Stand,Office,5,32.00,160.00,Mobile Wallet,Completed
+TXN1265,2026-12-03,Saad Butt,Laptop,Electronics,2,760.00,1520.00,Mobile Wallet,Cancelled
+TXN1828,2026-12-06,Ali Shah,Laptop,Electronics,4,800.00,3200.00,Cash,Completed
+TXN1066,2026-12-14,Noor Chaudhry,Headphones,Accessories,2,35.00,70.00,Cash,Completed
+TXN1934,2026-12-14,Noor Ahmed,External SSD,Storage,3,95.00,285.00,Cash,Completed
+TXN1275,not-a-date,Hassan Malik,Printer,Office,1,157.50,157.50,Mobile Wallet,Completed
+TXN1060,2026-12-05,Ali Siddiqui,Monitor,Electronics,0,171.00,855.00,Bank Transfer,Completed
+TXN1370,2026-12-05,Sara Siddiqui,Monitor,Electronics,2,180.00,360.00,Mobile Wallet,Completed
+TXN1890,2026-12-22,Hassan Farooq,Smartphone,Electronics,1,475.00,475.00,Bank Transfer,Cancelled
+TXN1621,2026-12-18,Fatima Chaudhry,Router,Networking,1,65.00,65.00,Cash,Pending
+TXN1087,2026-12-15,Sara Hussain,Desk Lamp,Office,2,28.00,56.00,Bank Transfer,Completed
